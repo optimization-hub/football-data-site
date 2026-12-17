@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T01:22:29.641575Z",
+  "updatedAt": "2026-12-17T01:24:10.616760Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2980,7 +2980,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565894,
@@ -3039,7 +3039,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565895,
@@ -3098,7 +3098,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565896,
@@ -3157,7 +3157,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565899,
@@ -3216,7 +3216,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565901,
@@ -3275,7 +3275,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565898,
@@ -3334,7 +3334,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565897,
@@ -3393,7 +3393,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565900,
@@ -3452,7 +3452,7 @@
             "id": 2522,
             "startDate": "2026-08-28",
             "endDate": "2027-05-22",
-            "currentMatchday": 13,
+            "currentMatchday": 14,
             "winner": null
           },
           "id": 565893,
