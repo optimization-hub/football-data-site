@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:08:19.555905Z",
+  "updatedAt": "2026-12-18T18:10:16.553480Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2000,11 +2000,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-18T18:09:56Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2020,11 +2020,11 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             },
             "halfTime": {
               "home": null,
@@ -2599,13 +2599,13 @@
               },
               "playedGames": 16,
               "form": null,
-              "won": 12,
-              "draw": 4,
+              "won": 13,
+              "draw": 3,
               "lost": 0,
-              "points": 40,
-              "goalsFor": 34,
+              "points": 42,
+              "goalsFor": 35,
               "goalsAgainst": 13,
-              "goalDifference": 21
+              "goalDifference": 22
             },
             {
               "position": 2,
@@ -2695,12 +2695,12 @@
               "playedGames": 16,
               "form": null,
               "won": 8,
-              "draw": 4,
-              "lost": 4,
-              "points": 28,
+              "draw": 3,
+              "lost": 5,
+              "points": 27,
               "goalsFor": 35,
-              "goalsAgainst": 26,
-              "goalDifference": 9
+              "goalsAgainst": 27,
+              "goalDifference": 8
             },
             {
               "position": 7,
