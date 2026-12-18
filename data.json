@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:36:14.889555Z",
+  "updatedAt": "2026-12-18T19:38:33.199085Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3003,7 +3003,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T19:35:48Z",
+          "lastUpdated": "2026-12-18T19:37:56Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
