@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:12:16.282850Z",
+  "updatedAt": "2026-12-18T18:14:19.334257Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2004,7 +2004,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T18:12:04Z",
+          "lastUpdated": "2026-12-18T18:14:12Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -4112,7 +4112,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://crests.football-data.org/535.png"
+                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
               },
               "playedGames": 14,
               "form": null,
