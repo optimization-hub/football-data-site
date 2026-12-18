@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:28:16.527096Z",
+  "updatedAt": "2026-12-18T17:30:19.839542Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3026,7 +3026,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 57527,
+              "name": "Timo Gerach",
+              "type": "REFEREE",
+              "nationality": "Germany"
+            }
+          ]
         },
         {
           "area": {
