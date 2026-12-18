@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T20:24:17.465513Z",
+  "updatedAt": "2026-12-18T20:26:13.880621Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2070,7 +2070,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T20:23:48Z",
+          "lastUpdated": "2026-12-18T20:25:56Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -3003,7 +3003,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T20:23:48Z",
+          "lastUpdated": "2026-12-18T20:24:52Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
@@ -3026,8 +3026,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
