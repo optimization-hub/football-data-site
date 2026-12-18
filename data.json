@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:44:16.470074Z",
+  "updatedAt": "2026-12-18T17:46:15.752717Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2004,7 +2004,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T17:43:16Z",
+          "lastUpdated": "2026-12-18T17:45:24Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2100,7 +2100,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 206189,
+              "name": "Juan Luca Sacchi",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
