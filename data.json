@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T18:10:16.553480Z",
+  "updatedAt": "2026-12-18T18:12:16.282850Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2004,7 +2004,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T18:09:56Z",
+          "lastUpdated": "2026-12-18T18:12:04Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
