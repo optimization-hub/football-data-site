@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:38:33.199085Z",
+  "updatedAt": "2026-12-18T19:40:15.809214Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2000,11 +2000,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T19:27:48Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2020,15 +2020,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 6
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3003,7 +3003,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T19:37:56Z",
+          "lastUpdated": "2026-12-18T19:40:04Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
