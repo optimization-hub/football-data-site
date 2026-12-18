@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:28:10.891008Z",
+  "updatedAt": "2026-12-18T15:30:20.316307Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2034,7 +2034,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 57826,
+              "name": "Simone Sozza",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
