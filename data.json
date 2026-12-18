@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:06:15.961585Z",
+  "updatedAt": "2026-12-18T21:08:14.766476Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2000,11 +2000,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-18T19:27:48Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2020,15 +2020,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 6
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
@@ -2066,11 +2066,11 @@
           },
           "id": 558486,
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-18T21:07:32Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2086,15 +2086,15 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 3
             }
           },
           "odds": {
@@ -3003,7 +3003,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T21:05:24Z",
+          "lastUpdated": "2026-12-18T21:07:32Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
