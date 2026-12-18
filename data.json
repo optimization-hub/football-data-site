@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:58:13.793899Z",
+  "updatedAt": "2026-12-18T18:00:27.462916Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2004,7 +2004,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T17:58:12Z",
+          "lastUpdated": "2026-12-18T18:00:20Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2597,12 +2597,12 @@
                 "tla": "LAZ",
                 "crest": "https://crests.football-data.org/110.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 12,
-              "draw": 3,
+              "draw": 4,
               "lost": 0,
-              "points": 39,
+              "points": 40,
               "goalsFor": 34,
               "goalsAgainst": 13,
               "goalDifference": 21
@@ -2692,12 +2692,12 @@
                 "tla": "FRO",
                 "crest": "https://crests.football-data.org/470.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 8,
-              "draw": 3,
+              "draw": 4,
               "lost": 4,
-              "points": 27,
+              "points": 28,
               "goalsFor": 35,
               "goalsAgainst": 26,
               "goalDifference": 9
