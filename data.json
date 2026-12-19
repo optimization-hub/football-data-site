@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:46:25.993899Z",
+  "updatedAt": "2026-12-19T12:48:15.582426Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -34,7 +34,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T12:46:12Z",
+          "lastUpdated": "2026-12-19T12:47:16Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
