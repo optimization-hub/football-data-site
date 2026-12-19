@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:58:14.251287Z",
+  "updatedAt": "2026-12-19T12:00:26.331093Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2593,7 +2593,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11006,
+              "name": "Rosario Abisso",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
