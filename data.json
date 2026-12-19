@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:20:19.117780Z",
+  "updatedAt": "2026-12-19T12:22:19.853221Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2427,11 +2427,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2447,15 +2447,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 6
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2493,11 +2493,11 @@
           },
           "id": 558486,
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2513,15 +2513,15 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 5
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 3
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2563,7 +2563,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 471,
             "name": "US Sassuolo Calcio",
@@ -2629,7 +2629,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
@@ -2688,7 +2688,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2747,7 +2747,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -2806,7 +2806,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -2865,7 +2865,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 454,
             "name": "Venezia FC",
@@ -2924,7 +2924,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -2983,7 +2983,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
