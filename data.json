@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:06:22.849806Z",
+  "updatedAt": "2026-12-19T20:08:13.287769Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2744,7 +2744,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T20:05:40Z",
+          "lastUpdated": "2026-12-19T20:07:48Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
