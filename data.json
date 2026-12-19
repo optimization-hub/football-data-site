@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:22:13.882851Z",
+  "updatedAt": "2026-12-19T13:24:16.337396Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -34,7 +34,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:21:24Z",
+          "lastUpdated": "2026-12-19T13:23:32Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -1460,7 +1460,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:21:56Z",
+          "lastUpdated": "2026-12-19T13:24:04Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
