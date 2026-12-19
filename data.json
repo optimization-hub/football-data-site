@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T23:02:15.867318Z",
+  "updatedAt": "2026-12-19T23:04:31.714632Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2608,11 +2608,11 @@
           },
           "id": 558480,
           "utcDate": "2026-12-19T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T16:01:24Z",
           "homeTeam": {
             "id": 471,
             "name": "US Sassuolo Calcio",
@@ -2628,15 +2628,15 @@
             "crest": "https://crests.football-data.org/112.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 4,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -2674,11 +2674,11 @@
           },
           "id": 558479,
           "utcDate": "2026-12-19T17:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T19:03:48Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
@@ -2694,15 +2694,15 @@
             "crest": "https://crests.football-data.org/7397.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -2740,11 +2740,11 @@
           },
           "id": 558481,
           "utcDate": "2026-12-19T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T21:44:52Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2760,15 +2760,15 @@
             "crest": "https://crests.football-data.org/109.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
