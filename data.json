@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:14:23.615910Z",
+  "updatedAt": "2026-12-19T20:16:14.764908Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1665,7 +1665,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T20:14:12Z",
+          "lastUpdated": "2026-12-19T20:15:16Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -1684,7 +1684,7 @@
             "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
+              "home": 2,
               "away": 0
             },
             "halfTime": {
@@ -2744,7 +2744,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T20:14:12Z",
+          "lastUpdated": "2026-12-19T20:15:16Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
