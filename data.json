@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:34:15.174336Z",
+  "updatedAt": "2026-12-19T17:36:15.052017Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -294,11 +294,11 @@
           },
           "id": 560700,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T17:35:48Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -314,11 +314,11 @@
             "crest": "https://crests.football-data.org/73.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -1595,11 +1595,11 @@
           },
           "id": 564792,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T17:35:48Z",
           "homeTeam": {
             "id": 79,
             "name": "CA Osasuna",
@@ -1615,11 +1615,11 @@
             "crest": "https://crests.football-data.org/94.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -2671,7 +2671,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:34:12Z",
+          "lastUpdated": "2026-12-19T17:35:16Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
@@ -3812,11 +3812,11 @@
           },
           "id": 565898,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-19T17:35:48Z",
           "homeTeam": {
             "id": 721,
             "name": "RB Leipzig",
@@ -3832,11 +3832,11 @@
             "crest": "https://crests.football-data.org/4.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
