@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T00:16:33.134371Z",
+  "updatedAt": "2026-12-19T00:18:32.842209Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2413,11 +2413,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T23:25:12Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2433,15 +2433,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 6
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2479,11 +2479,11 @@
           },
           "id": 558486,
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T23:25:12Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2499,15 +2499,15 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 5
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 3
+              "home": null,
+              "away": null
             }
           },
           "odds": {
