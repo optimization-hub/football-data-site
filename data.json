@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:36:15.450412Z",
+  "updatedAt": "2026-12-19T13:38:14.647972Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -30,11 +30,11 @@
           },
           "id": 560695,
           "utcDate": "2026-12-19T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:25:40Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -50,15 +50,15 @@
             "crest": "https://crests.football-data.org/67.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -1456,11 +1456,11 @@
           },
           "id": 564797,
           "utcDate": "2026-12-19T13:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T13:37:56Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
@@ -1476,11 +1476,11 @@
             "crest": "https://crests.football-data.org/5335.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             },
             "halfTime": {
               "home": null,
