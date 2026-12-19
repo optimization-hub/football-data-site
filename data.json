@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:26:28.643715Z",
+  "updatedAt": "2026-12-19T13:28:15.663634Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1460,7 +1460,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:26:12Z",
+          "lastUpdated": "2026-12-19T13:27:16Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
