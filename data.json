@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T23:58:14.675247Z",
+  "updatedAt": "2026-12-19T00:00:38.312837Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -579,6 +579,419 @@
             "shortName": "Aston Villa",
             "tla": "AVL",
             "crest": "https://crests.football-data.org/58.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560702,
+          "utcDate": "2026-12-26T12:30:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "shortName": "Aston Villa",
+            "tla": "AVL",
+            "crest": "https://crests.football-data.org/58.png"
+          },
+          "awayTeam": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560705,
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 62,
+            "name": "Everton FC",
+            "shortName": "Everton",
+            "tla": "EVE",
+            "crest": "https://crests.football-data.org/62.png"
+          },
+          "awayTeam": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "shortName": "Sunderland",
+            "tla": "SUN",
+            "crest": "https://crests.football-data.org/71.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560708,
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 63,
+            "name": "Fulham FC",
+            "shortName": "Fulham",
+            "tla": "FUL",
+            "crest": "https://crests.football-data.org/63.png"
+          },
+          "awayTeam": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "shortName": "Brighton Hove",
+            "tla": "BHA",
+            "crest": "https://crests.football-data.org/397.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560709,
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC",
+            "shortName": "Tottenham",
+            "tla": "TOT",
+            "crest": "https://crests.football-data.org/73.png"
+          },
+          "awayTeam": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "shortName": "Bournemouth",
+            "tla": "BOU",
+            "crest": "https://crests.football-data.org/bournemouth.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560711,
+          "utcDate": "2026-12-26T15:00:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "shortName": "Ipswich Town",
+            "tla": "IPS",
+            "crest": "https://crests.football-data.org/349.png"
+          },
+          "awayTeam": {
+            "id": 402,
+            "name": "Brentford FC",
+            "shortName": "Brentford",
+            "tla": "BRE",
+            "crest": "https://crests.football-data.org/402.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560710,
+          "utcDate": "2026-12-26T17:30:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "shortName": "Hull City",
+            "tla": "HUL",
+            "crest": "https://crests.football-data.org/322.png"
+          },
+          "awayTeam": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "shortName": "Liverpool",
+            "tla": "LIV",
+            "crest": "https://crests.football-data.org/64.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560707,
+          "utcDate": "2026-12-26T20:00:00Z",
+          "status": "TIMED",
+          "matchday": 17,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-18T00:20:29Z",
+          "homeTeam": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "shortName": "Newcastle",
+            "tla": "NEW",
+            "crest": "https://crests.football-data.org/67.png"
+          },
+          "awayTeam": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "shortName": "Man City",
+            "tla": "MCI",
+            "crest": "https://crests.football-data.org/65.png"
           },
           "score": {
             "winner": null,
@@ -2000,11 +2413,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T23:25:12Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2020,15 +2433,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 6
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2066,11 +2479,11 @@
           },
           "id": 558486,
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T23:25:12Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2086,15 +2499,15 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 5
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 3
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2603,9 +3016,9 @@
               "draw": 3,
               "lost": 0,
               "points": 42,
-              "goalsFor": 36,
-              "goalsAgainst": 13,
-              "goalDifference": 23
+              "goalsFor": 40,
+              "goalsAgainst": 15,
+              "goalDifference": 25
             },
             {
               "position": 2,
@@ -2616,15 +3029,15 @@
                 "tla": "INT",
                 "crest": "https://crests.football-data.org/108.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 10,
+              "won": 11,
               "draw": 4,
               "lost": 1,
-              "points": 34,
-              "goalsFor": 43,
-              "goalsAgainst": 24,
-              "goalDifference": 19
+              "points": 37,
+              "goalsFor": 48,
+              "goalsAgainst": 25,
+              "goalDifference": 23
             },
             {
               "position": 3,
@@ -2698,9 +3111,9 @@
               "draw": 3,
               "lost": 5,
               "points": 27,
-              "goalsFor": 35,
-              "goalsAgainst": 28,
-              "goalDifference": 7
+              "goalsFor": 37,
+              "goalsAgainst": 32,
+              "goalDifference": 5
             },
             {
               "position": 7,
@@ -2863,15 +3276,15 @@
                 "tla": "USL",
                 "crest": "https://crests.football-data.org/5890.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 4,
               "draw": 1,
-              "lost": 10,
+              "lost": 11,
               "points": 13,
-              "goalsFor": 14,
-              "goalsAgainst": 28,
-              "goalDifference": -14
+              "goalsFor": 15,
+              "goalsAgainst": 33,
+              "goalDifference": -18
             },
             {
               "position": 16,
@@ -3543,6 +3956,25 @@
             {
               "position": 2,
               "team": {
+                "id": 5,
+                "name": "FC Bayern München",
+                "shortName": "Bayern",
+                "tla": "FCB",
+                "crest": "https://crests.football-data.org/5.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 8,
+              "draw": 5,
+              "lost": 1,
+              "points": 29,
+              "goalsFor": 34,
+              "goalsAgainst": 13,
+              "goalDifference": 21
+            },
+            {
+              "position": 3,
+              "team": {
                 "id": 3,
                 "name": "Bayer 04 Leverkusen",
                 "shortName": "Leverkusen",
@@ -3560,7 +3992,7 @@
               "goalDifference": 13
             },
             {
-              "position": 3,
+              "position": 4,
               "team": {
                 "id": 17,
                 "name": "SC Freiburg",
@@ -3577,25 +4009,6 @@
               "goalsFor": 28,
               "goalsAgainst": 14,
               "goalDifference": 14
-            },
-            {
-              "position": 4,
-              "team": {
-                "id": 5,
-                "name": "FC Bayern München",
-                "shortName": "Bayern",
-                "tla": "FCB",
-                "crest": "https://crests.football-data.org/5.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 7,
-              "draw": 5,
-              "lost": 1,
-              "points": 26,
-              "goalsFor": 32,
-              "goalsAgainst": 13,
-              "goalDifference": 19
             },
             {
               "position": 5,
@@ -3644,15 +4057,15 @@
                 "tla": "SVW",
                 "crest": "https://crests.football-data.org/12.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 5,
               "draw": 4,
-              "lost": 4,
+              "lost": 5,
               "points": 19,
               "goalsFor": 25,
-              "goalsAgainst": 23,
-              "goalDifference": 2
+              "goalsAgainst": 25,
+              "goalDifference": 0
             },
             {
               "position": 8,
