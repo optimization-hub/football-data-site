@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:24:15.776870Z",
+  "updatedAt": "2026-12-19T14:26:16.029824Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -30,11 +30,11 @@
           },
           "id": 560695,
           "utcDate": "2026-12-19T12:30:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T14:23:48Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -50,15 +50,15 @@
             "crest": "https://crests.football-data.org/67.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 4
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -1460,7 +1460,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T14:23:48Z",
+          "lastUpdated": "2026-12-19T14:25:56Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
@@ -2591,7 +2591,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T14:23:48Z",
+          "lastUpdated": "2026-12-19T14:25:56Z",
           "homeTeam": {
             "id": 471,
             "name": "US Sassuolo Calcio",
