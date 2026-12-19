@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:40:16.095152Z",
+  "updatedAt": "2026-12-19T21:42:16.612745Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1665,7 +1665,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T21:39:32Z",
+          "lastUpdated": "2026-12-19T21:41:40Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -2744,7 +2744,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T21:39:32Z",
+          "lastUpdated": "2026-12-19T21:41:40Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
