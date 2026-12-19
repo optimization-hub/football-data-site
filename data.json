@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:14:22.929814Z",
+  "updatedAt": "2026-12-19T13:16:15.385559Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -34,7 +34,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:13:56Z",
+          "lastUpdated": "2026-12-19T13:16:04Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -1460,7 +1460,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:13:24Z",
+          "lastUpdated": "2026-12-19T13:15:32Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
@@ -1556,7 +1556,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 15628,
+              "name": "Ricardo de Burgos",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
