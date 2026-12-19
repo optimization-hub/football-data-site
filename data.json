@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T16:36:13.345346Z",
+  "updatedAt": "2026-12-19T16:38:16.225569Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -30,11 +30,11 @@
           },
           "id": 560695,
           "utcDate": "2026-12-19T12:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T14:32:52Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -50,15 +50,15 @@
             "crest": "https://crests.football-data.org/67.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 4
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             }
           },
           "odds": {
@@ -96,11 +96,11 @@
           },
           "id": 560692,
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T16:37:40Z",
           "homeTeam": {
             "id": 341,
             "name": "Leeds United FC",
@@ -116,15 +116,15 @@
             "crest": "https://crests.football-data.org/63.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
@@ -162,11 +162,11 @@
           },
           "id": 560696,
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T16:37:08Z",
           "homeTeam": {
             "id": 65,
             "name": "Manchester City FC",
@@ -182,15 +182,15 @@
             "crest": "https://crests.football-data.org/322.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -228,11 +228,11 @@
           },
           "id": 560698,
           "utcDate": "2026-12-19T15:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T16:37:40Z",
           "homeTeam": {
             "id": 1044,
             "name": "AFC Bournemouth",
@@ -248,15 +248,15 @@
             "crest": "https://crests.football-data.org/1076.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -1533,7 +1533,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T16:35:32Z",
+          "lastUpdated": "2026-12-19T16:37:40Z",
           "homeTeam": {
             "id": 95,
             "name": "Valencia CF",
