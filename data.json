@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:58:16.283482Z",
+  "updatedAt": "2026-12-19T18:00:30.599534Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -298,7 +298,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:58:12Z",
+          "lastUpdated": "2026-12-19T17:59:16Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -364,7 +364,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -423,7 +423,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 351,
             "name": "Nottingham Forest FC",
@@ -482,7 +482,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 71,
             "name": "Sunderland AFC",
@@ -541,7 +541,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -600,7 +600,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 61,
             "name": "Chelsea FC",
@@ -659,7 +659,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -718,7 +718,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 62,
             "name": "Everton FC",
@@ -777,7 +777,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 63,
             "name": "Fulham FC",
@@ -836,7 +836,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -895,7 +895,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 349,
             "name": "Ipswich Town FC",
@@ -954,7 +954,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
@@ -1013,7 +1013,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 67,
             "name": "Newcastle United FC",
@@ -1080,15 +1080,15 @@
                 "tla": "MCI",
                 "crest": "https://crests.football-data.org/65.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 8,
+              "won": 9,
               "draw": 4,
               "lost": 3,
-              "points": 28,
-              "goalsFor": 30,
-              "goalsAgainst": 20,
-              "goalDifference": 10
+              "points": 31,
+              "goalsFor": 32,
+              "goalsAgainst": 21,
+              "goalDifference": 11
             },
             {
               "position": 3,
@@ -1112,24 +1112,43 @@
             {
               "position": 4,
               "team": {
+                "id": 341,
+                "name": "Leeds United FC",
+                "shortName": "Leeds United",
+                "tla": "LEE",
+                "crest": "https://crests.football-data.org/341.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 7,
+              "draw": 6,
+              "lost": 3,
+              "points": 27,
+              "goalsFor": 22,
+              "goalsAgainst": 12,
+              "goalDifference": 10
+            },
+            {
+              "position": 5,
+              "team": {
                 "id": 64,
                 "name": "Liverpool FC",
                 "shortName": "Liverpool",
                 "tla": "LIV",
                 "crest": "https://crests.football-data.org/64.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 7,
-              "draw": 5,
+              "draw": 6,
               "lost": 3,
-              "points": 26,
+              "points": 27,
               "goalsFor": 21,
               "goalsAgainst": 15,
               "goalDifference": 6
             },
             {
-              "position": 5,
+              "position": 6,
               "team": {
                 "id": 402,
                 "name": "Brentford FC",
@@ -1137,18 +1156,37 @@
                 "tla": "BRE",
                 "crest": "https://crests.football-data.org/402.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
               "draw": 7,
-              "lost": 2,
+              "lost": 3,
               "points": 25,
-              "goalsFor": 28,
-              "goalsAgainst": 13,
-              "goalDifference": 15
+              "goalsFor": 29,
+              "goalsAgainst": 17,
+              "goalDifference": 12
             },
             {
-              "position": 6,
+              "position": 7,
+              "team": {
+                "id": 67,
+                "name": "Newcastle United FC",
+                "shortName": "Newcastle",
+                "tla": "NEW",
+                "crest": "https://crests.football-data.org/67.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 7,
+              "draw": 4,
+              "lost": 5,
+              "points": 25,
+              "goalsFor": 25,
+              "goalsAgainst": 21,
+              "goalDifference": 4
+            },
+            {
+              "position": 8,
               "team": {
                 "id": 322,
                 "name": "Hull City AFC",
@@ -1156,37 +1194,18 @@
                 "tla": "HUL",
                 "crest": "https://crests.football-data.org/322.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 6,
               "draw": 6,
-              "lost": 3,
+              "lost": 4,
               "points": 24,
-              "goalsFor": 21,
-              "goalsAgainst": 14,
-              "goalDifference": 7
+              "goalsFor": 22,
+              "goalsAgainst": 16,
+              "goalDifference": 6
             },
             {
-              "position": 7,
-              "team": {
-                "id": 341,
-                "name": "Leeds United FC",
-                "shortName": "Leeds United",
-                "tla": "LEE",
-                "crest": "https://crests.football-data.org/341.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 6,
-              "draw": 6,
-              "lost": 3,
-              "points": 24,
-              "goalsFor": 19,
-              "goalsAgainst": 12,
-              "goalDifference": 7
-            },
-            {
-              "position": 8,
+              "position": 9,
               "team": {
                 "id": 61,
                 "name": "Chelsea FC",
@@ -1205,7 +1224,26 @@
               "goalDifference": 3
             },
             {
-              "position": 9,
+              "position": 10,
+              "team": {
+                "id": 1044,
+                "name": "AFC Bournemouth",
+                "shortName": "Bournemouth",
+                "tla": "BOU",
+                "crest": "https://crests.football-data.org/bournemouth.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 6,
+              "draw": 5,
+              "lost": 5,
+              "points": 23,
+              "goalsFor": 22,
+              "goalsAgainst": 22,
+              "goalDifference": 0
+            },
+            {
+              "position": 11,
               "team": {
                 "id": 58,
                 "name": "Aston Villa FC",
@@ -1224,44 +1262,6 @@
               "goalDifference": 4
             },
             {
-              "position": 10,
-              "team": {
-                "id": 67,
-                "name": "Newcastle United FC",
-                "shortName": "Newcastle",
-                "tla": "NEW",
-                "crest": "https://crests.football-data.org/67.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 6,
-              "draw": 4,
-              "lost": 5,
-              "points": 22,
-              "goalsFor": 21,
-              "goalsAgainst": 20,
-              "goalDifference": 1
-            },
-            {
-              "position": 11,
-              "team": {
-                "id": 1044,
-                "name": "AFC Bournemouth",
-                "shortName": "Bournemouth",
-                "tla": "BOU",
-                "crest": "https://crests.football-data.org/bournemouth.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 6,
-              "draw": 4,
-              "lost": 5,
-              "points": 22,
-              "goalsFor": 21,
-              "goalsAgainst": 21,
-              "goalDifference": 0
-            },
-            {
               "position": 12,
               "team": {
                 "id": 73,
@@ -1270,12 +1270,12 @@
                 "tla": "TOT",
                 "crest": "https://crests.football-data.org/73.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 5,
-              "draw": 5,
+              "draw": 6,
               "lost": 5,
-              "points": 20,
+              "points": 21,
               "goalsFor": 16,
               "goalsAgainst": 15,
               "goalDifference": 1
@@ -1302,6 +1302,25 @@
             {
               "position": 14,
               "team": {
+                "id": 1076,
+                "name": "Coventry City FC",
+                "shortName": "Coventry City",
+                "tla": "COV",
+                "crest": "https://crests.football-data.org/1076.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 5,
+              "draw": 1,
+              "lost": 10,
+              "points": 16,
+              "goalsFor": 17,
+              "goalsAgainst": 34,
+              "goalDifference": -17
+            },
+            {
+              "position": 15,
+              "team": {
                 "id": 351,
                 "name": "Nottingham Forest FC",
                 "shortName": "Nottingham",
@@ -1319,25 +1338,6 @@
               "goalDifference": -5
             },
             {
-              "position": 15,
-              "team": {
-                "id": 1076,
-                "name": "Coventry City FC",
-                "shortName": "Coventry City",
-                "tla": "COV",
-                "crest": "https://crests.football-data.org/1076.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 5,
-              "draw": 0,
-              "lost": 10,
-              "points": 15,
-              "goalsFor": 16,
-              "goalsAgainst": 33,
-              "goalDifference": -17
-            },
-            {
               "position": 16,
               "team": {
                 "id": 63,
@@ -1346,15 +1346,15 @@
                 "tla": "FUL",
                 "crest": "https://crests.football-data.org/63.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 2,
               "draw": 7,
-              "lost": 6,
+              "lost": 7,
               "points": 13,
               "goalsFor": 15,
-              "goalsAgainst": 20,
-              "goalDifference": -5
+              "goalsAgainst": 23,
+              "goalDifference": -8
             },
             {
               "position": 17,
@@ -1599,7 +1599,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:58:12Z",
+          "lastUpdated": "2026-12-19T18:00:20Z",
           "homeTeam": {
             "id": 79,
             "name": "CA Osasuna",
@@ -1695,7 +1695,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 214213,
+              "name": "Francisco Hernández Maeso",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
@@ -2143,18 +2150,37 @@
                 "tla": "SEV",
                 "crest": "https://crests.football-data.org/559.png"
               },
-              "playedGames": 16,
+              "playedGames": 17,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 5,
               "lost": 4,
-              "points": 26,
-              "goalsFor": 28,
+              "points": 29,
+              "goalsFor": 32,
               "goalsAgainst": 23,
-              "goalDifference": 5
+              "goalDifference": 9
             },
             {
               "position": 6,
+              "team": {
+                "id": 94,
+                "name": "Villarreal CF",
+                "shortName": "Villarreal",
+                "tla": "VIL",
+                "crest": "https://crests.football-data.org/94.png"
+              },
+              "playedGames": 17,
+              "form": null,
+              "won": 7,
+              "draw": 4,
+              "lost": 6,
+              "points": 25,
+              "goalsFor": 27,
+              "goalsAgainst": 21,
+              "goalDifference": 6
+            },
+            {
+              "position": 7,
               "team": {
                 "id": 92,
                 "name": "Real Sociedad de Fútbol",
@@ -2173,7 +2199,7 @@
               "goalDifference": -6
             },
             {
-              "position": 7,
+              "position": 8,
               "team": {
                 "id": 77,
                 "name": "Athletic Club",
@@ -2192,26 +2218,26 @@
               "goalDifference": 9
             },
             {
-              "position": 8,
+              "position": 9,
               "team": {
-                "id": 94,
-                "name": "Villarreal CF",
-                "shortName": "Villarreal",
-                "tla": "VIL",
-                "crest": "https://crests.football-data.org/94.png"
+                "id": 80,
+                "name": "RCD Espanyol de Barcelona",
+                "shortName": "Espanyol",
+                "tla": "ESP",
+                "crest": "https://crests.football-data.org/80.png"
               },
-              "playedGames": 16,
+              "playedGames": 17,
               "form": null,
-              "won": 7,
-              "draw": 3,
+              "won": 5,
+              "draw": 6,
               "lost": 6,
-              "points": 24,
-              "goalsFor": 26,
-              "goalsAgainst": 20,
-              "goalDifference": 6
+              "points": 21,
+              "goalsFor": 19,
+              "goalsAgainst": 17,
+              "goalDifference": 2
             },
             {
-              "position": 9,
+              "position": 10,
               "team": {
                 "id": 263,
                 "name": "Deportivo Alavés",
@@ -2230,7 +2256,7 @@
               "goalDifference": 1
             },
             {
-              "position": 10,
+              "position": 11,
               "team": {
                 "id": 5335,
                 "name": "Real Racing Club de Santander",
@@ -2238,18 +2264,37 @@
                 "tla": "SAN",
                 "crest": "https://crests.football-data.org/5335.png"
               },
-              "playedGames": 16,
+              "playedGames": 17,
               "form": null,
               "won": 6,
               "draw": 3,
-              "lost": 7,
+              "lost": 8,
               "points": 21,
               "goalsFor": 25,
-              "goalsAgainst": 36,
-              "goalDifference": -11
+              "goalsAgainst": 40,
+              "goalDifference": -15
             },
             {
-              "position": 11,
+              "position": 12,
+              "team": {
+                "id": 79,
+                "name": "CA Osasuna",
+                "shortName": "Osasuna",
+                "tla": "OSA",
+                "crest": "https://crests.football-data.org/79.png"
+              },
+              "playedGames": 17,
+              "form": null,
+              "won": 5,
+              "draw": 5,
+              "lost": 7,
+              "points": 20,
+              "goalsFor": 17,
+              "goalsAgainst": 30,
+              "goalDifference": -13
+            },
+            {
+              "position": 13,
               "team": {
                 "id": 560,
                 "name": "RC Deportivo La Coruña",
@@ -2266,44 +2311,6 @@
               "goalsFor": 20,
               "goalsAgainst": 24,
               "goalDifference": -4
-            },
-            {
-              "position": 12,
-              "team": {
-                "id": 79,
-                "name": "CA Osasuna",
-                "shortName": "Osasuna",
-                "tla": "OSA",
-                "crest": "https://crests.football-data.org/79.png"
-              },
-              "playedGames": 16,
-              "form": null,
-              "won": 5,
-              "draw": 4,
-              "lost": 7,
-              "points": 19,
-              "goalsFor": 16,
-              "goalsAgainst": 29,
-              "goalDifference": -13
-            },
-            {
-              "position": 13,
-              "team": {
-                "id": 80,
-                "name": "RCD Espanyol de Barcelona",
-                "shortName": "Espanyol",
-                "tla": "ESP",
-                "crest": "https://crests.football-data.org/80.png"
-              },
-              "playedGames": 16,
-              "form": null,
-              "won": 4,
-              "draw": 6,
-              "lost": 6,
-              "points": 18,
-              "goalsFor": 17,
-              "goalsAgainst": 17,
-              "goalDifference": 0
             },
             {
               "position": 14,
@@ -2333,15 +2340,15 @@
                 "tla": "VAL",
                 "crest": "https://crests.football-data.org/95.png"
               },
-              "playedGames": 16,
+              "playedGames": 17,
               "form": null,
               "won": 4,
               "draw": 5,
-              "lost": 7,
+              "lost": 8,
               "points": 17,
               "goalsFor": 15,
-              "goalsAgainst": 23,
-              "goalDifference": -8
+              "goalsAgainst": 25,
+              "goalDifference": -10
             },
             {
               "position": 16,
@@ -2469,11 +2476,11 @@
           },
           "id": 558482,
           "utcDate": "2026-12-18T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2489,15 +2496,15 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 6
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
@@ -2535,11 +2542,11 @@
           },
           "id": 558486,
           "utcDate": "2026-12-18T19:45:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2555,15 +2562,15 @@
             "crest": "https://crests.football-data.org/108.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 5
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 3
             }
           },
           "odds": {
@@ -2667,7 +2674,7 @@
           },
           "id": 558479,
           "utcDate": "2026-12-19T17:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -2737,7 +2744,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2803,7 +2810,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -2862,7 +2869,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -2921,7 +2928,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 454,
             "name": "Venezia FC",
@@ -2980,7 +2987,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -3039,7 +3046,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
@@ -3125,15 +3132,15 @@
                 "tla": "MIL",
                 "crest": "https://crests.football-data.org/98.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
-              "won": 10,
+              "won": 11,
               "draw": 4,
               "lost": 1,
-              "points": 34,
-              "goalsFor": 31,
+              "points": 37,
+              "goalsFor": 32,
               "goalsAgainst": 15,
-              "goalDifference": 16
+              "goalDifference": 17
             },
             {
               "position": 4,
@@ -3163,15 +3170,15 @@
                 "tla": "COM",
                 "crest": "https://crests.football-data.org/7397.png"
               },
-              "playedGames": 15,
+              "playedGames": 16,
               "form": null,
               "won": 10,
               "draw": 2,
-              "lost": 3,
+              "lost": 4,
               "points": 32,
               "goalsFor": 25,
-              "goalsAgainst": 13,
-              "goalDifference": 12
+              "goalsAgainst": 14,
+              "goalDifference": 11
             },
             {
               "position": 6,
@@ -3347,6 +3354,25 @@
             {
               "position": 15,
               "team": {
+                "id": 471,
+                "name": "US Sassuolo Calcio",
+                "shortName": "Sassuolo",
+                "tla": "SAS",
+                "crest": "https://crests.football-data.org/471.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 4,
+              "draw": 3,
+              "lost": 9,
+              "points": 15,
+              "goalsFor": 22,
+              "goalsAgainst": 34,
+              "goalDifference": -12
+            },
+            {
+              "position": 16,
+              "team": {
                 "id": 5890,
                 "name": "US Lecce",
                 "shortName": "Lecce",
@@ -3364,7 +3390,7 @@
               "goalDifference": -18
             },
             {
-              "position": 16,
+              "position": 17,
               "team": {
                 "id": 99,
                 "name": "ACF Fiorentina",
@@ -3383,45 +3409,7 @@
               "goalDifference": -11
             },
             {
-              "position": 17,
-              "team": {
-                "id": 471,
-                "name": "US Sassuolo Calcio",
-                "shortName": "Sassuolo",
-                "tla": "SAS",
-                "crest": "https://crests.football-data.org/471.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 3,
-              "draw": 3,
-              "lost": 9,
-              "points": 12,
-              "goalsFor": 18,
-              "goalsAgainst": 33,
-              "goalDifference": -15
-            },
-            {
               "position": 18,
-              "team": {
-                "id": 112,
-                "name": "Parma Calcio 1913",
-                "shortName": "Parma",
-                "tla": "PAR",
-                "crest": "https://crests.football-data.org/112.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 3,
-              "draw": 2,
-              "lost": 10,
-              "points": 11,
-              "goalsFor": 11,
-              "goalsAgainst": 26,
-              "goalDifference": -15
-            },
-            {
-              "position": 19,
               "team": {
                 "id": 454,
                 "name": "Venezia FC",
@@ -3438,6 +3426,25 @@
               "goalsFor": 10,
               "goalsAgainst": 26,
               "goalDifference": -16
+            },
+            {
+              "position": 19,
+              "team": {
+                "id": 112,
+                "name": "Parma Calcio 1913",
+                "shortName": "Parma",
+                "tla": "PAR",
+                "crest": "https://crests.football-data.org/112.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 3,
+              "draw": 2,
+              "lost": 11,
+              "points": 11,
+              "goalsFor": 12,
+              "goalsAgainst": 30,
+              "goalDifference": -18
             },
             {
               "position": 20,
@@ -3555,11 +3562,11 @@
           },
           "id": 565895,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T16:29:40Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 719,
             "name": "SV 07 Elversberg",
@@ -3575,15 +3582,15 @@
             "crest": "https://crests.football-data.org/7.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 0
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3621,11 +3628,11 @@
           },
           "id": 565896,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T16:32:52Z",
+          "lastUpdated": "2026-12-19T01:32:00Z",
           "homeTeam": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
@@ -3641,15 +3648,15 @@
             "crest": "https://crests.football-data.org/19.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 4,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 0
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3687,11 +3694,11 @@
           },
           "id": 565899,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T16:28:36Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 15,
             "name": "1. FSV Mainz 05",
@@ -3707,15 +3714,15 @@
             "crest": "https://crests.football-data.org/1.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 2
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 2,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3753,11 +3760,11 @@
           },
           "id": 565901,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T16:28:36Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 16,
             "name": "FC Augsburg",
@@ -3773,15 +3780,15 @@
             "crest": "https://crests.football-data.org/29.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 3,
-              "away": 2
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3819,11 +3826,11 @@
           },
           "id": 565898,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:58:12Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 721,
             "name": "RB Leipzig",
@@ -3839,11 +3846,11 @@
             "crest": "https://crests.football-data.org/4.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 0
+              "home": null,
+              "away": null
             },
             "halfTime": {
               "home": null,
@@ -4049,24 +4056,43 @@
             {
               "position": 1,
               "team": {
+                "id": 3,
+                "name": "Bayer 04 Leverkusen",
+                "shortName": "Leverkusen",
+                "tla": "B04",
+                "crest": "https://crests.football-data.org/3.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 10,
+              "draw": 1,
+              "lost": 3,
+              "points": 31,
+              "goalsFor": 36,
+              "goalsAgainst": 20,
+              "goalDifference": 16
+            },
+            {
+              "position": 2,
+              "team": {
                 "id": 4,
                 "name": "Borussia Dortmund",
                 "shortName": "Dortmund",
                 "tla": "BVB",
                 "crest": "https://crests.football-data.org/4.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 9,
               "draw": 3,
-              "lost": 1,
+              "lost": 2,
               "points": 30,
               "goalsFor": 23,
-              "goalsAgainst": 11,
-              "goalDifference": 12
+              "goalsAgainst": 12,
+              "goalDifference": 11
             },
             {
-              "position": 2,
+              "position": 3,
               "team": {
                 "id": 5,
                 "name": "FC Bayern München",
@@ -4083,25 +4109,6 @@
               "goalsFor": 34,
               "goalsAgainst": 13,
               "goalDifference": 21
-            },
-            {
-              "position": 3,
-              "team": {
-                "id": 3,
-                "name": "Bayer 04 Leverkusen",
-                "shortName": "Leverkusen",
-                "tla": "B04",
-                "crest": "https://crests.football-data.org/3.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 9,
-              "draw": 1,
-              "lost": 3,
-              "points": 28,
-              "goalsFor": 32,
-              "goalsAgainst": 19,
-              "goalDifference": 13
             },
             {
               "position": 4,
@@ -4131,18 +4138,56 @@
                 "tla": "RBL",
                 "crest": "https://crests.football-data.org/721.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
-              "won": 7,
+              "won": 8,
               "draw": 1,
               "lost": 5,
-              "points": 22,
-              "goalsFor": 36,
+              "points": 25,
+              "goalsFor": 37,
               "goalsAgainst": 23,
-              "goalDifference": 13
+              "goalDifference": 14
             },
             {
               "position": 6,
+              "team": {
+                "id": 16,
+                "name": "FC Augsburg",
+                "shortName": "Augsburg",
+                "tla": "FCA",
+                "crest": "https://crests.football-data.org/16.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 6,
+              "draw": 3,
+              "lost": 5,
+              "points": 21,
+              "goalsFor": 34,
+              "goalsAgainst": 27,
+              "goalDifference": 7
+            },
+            {
+              "position": 7,
+              "team": {
+                "id": 719,
+                "name": "SV 07 Elversberg",
+                "shortName": "Elversberg",
+                "tla": "ELV",
+                "crest": "https://crests.football-data.org/719.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 6,
+              "draw": 2,
+              "lost": 6,
+              "points": 20,
+              "goalsFor": 27,
+              "goalsAgainst": 28,
+              "goalDifference": -1
+            },
+            {
+              "position": 8,
               "team": {
                 "id": 19,
                 "name": "Eintracht Frankfurt",
@@ -4150,18 +4195,18 @@
                 "tla": "SGE",
                 "crest": "https://crests.football-data.org/19.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 5,
               "draw": 5,
-              "lost": 3,
+              "lost": 4,
               "points": 20,
-              "goalsFor": 22,
-              "goalsAgainst": 25,
-              "goalDifference": -3
+              "goalsFor": 23,
+              "goalsAgainst": 29,
+              "goalDifference": -6
             },
             {
-              "position": 7,
+              "position": 9,
               "team": {
                 "id": 12,
                 "name": "SV Werder Bremen",
@@ -4180,45 +4225,26 @@
               "goalDifference": 0
             },
             {
-              "position": 8,
-              "team": {
-                "id": 719,
-                "name": "SV 07 Elversberg",
-                "shortName": "Elversberg",
-                "tla": "ELV",
-                "crest": "https://crests.football-data.org/719.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 6,
-              "draw": 1,
-              "lost": 6,
-              "points": 19,
-              "goalsFor": 26,
-              "goalsAgainst": 27,
-              "goalDifference": -1
-            },
-            {
-              "position": 9,
-              "team": {
-                "id": 16,
-                "name": "FC Augsburg",
-                "shortName": "Augsburg",
-                "tla": "FCA",
-                "crest": "https://crests.football-data.org/16.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 5,
-              "draw": 3,
-              "lost": 5,
-              "points": 18,
-              "goalsFor": 31,
-              "goalsAgainst": 25,
-              "goalDifference": 6
-            },
-            {
               "position": 10,
+              "team": {
+                "id": 1,
+                "name": "1. FC Köln",
+                "shortName": "1. FC Köln",
+                "tla": "KOE",
+                "crest": "https://crests.football-data.org/1.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 4,
+              "draw": 5,
+              "lost": 5,
+              "points": 17,
+              "goalsFor": 22,
+              "goalsAgainst": 20,
+              "goalDifference": 2
+            },
+            {
+              "position": 11,
               "team": {
                 "id": 10,
                 "name": "VfB Stuttgart",
@@ -4237,25 +4263,6 @@
               "goalDifference": -2
             },
             {
-              "position": 11,
-              "team": {
-                "id": 1,
-                "name": "1. FC Köln",
-                "shortName": "1. FC Köln",
-                "tla": "KOE",
-                "crest": "https://crests.football-data.org/1.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 4,
-              "draw": 4,
-              "lost": 5,
-              "points": 16,
-              "goalsFor": 20,
-              "goalsAgainst": 18,
-              "goalDifference": 2
-            },
-            {
               "position": 12,
               "team": {
                 "id": 15,
@@ -4264,18 +4271,37 @@
                 "tla": "M05",
                 "crest": "https://crests.football-data.org/15.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 5,
-              "draw": 1,
+              "draw": 2,
               "lost": 7,
-              "points": 16,
-              "goalsFor": 25,
-              "goalsAgainst": 28,
+              "points": 17,
+              "goalsFor": 27,
+              "goalsAgainst": 30,
               "goalDifference": -3
             },
             {
               "position": 13,
+              "team": {
+                "id": 7,
+                "name": "Hamburger SV",
+                "shortName": "HSV",
+                "tla": "HSV",
+                "crest": "https://crests.football-data.org/7.png"
+              },
+              "playedGames": 14,
+              "form": null,
+              "won": 5,
+              "draw": 2,
+              "lost": 7,
+              "points": 17,
+              "goalsFor": 14,
+              "goalsAgainst": 29,
+              "goalDifference": -15
+            },
+            {
+              "position": 14,
               "team": {
                 "id": 2,
                 "name": "TSG 1899 Hoffenheim",
@@ -4294,25 +4320,6 @@
               "goalDifference": -4
             },
             {
-              "position": 14,
-              "team": {
-                "id": 7,
-                "name": "Hamburger SV",
-                "shortName": "HSV",
-                "tla": "HSV",
-                "crest": "https://crests.football-data.org/7.png"
-              },
-              "playedGames": 13,
-              "form": null,
-              "won": 5,
-              "draw": 1,
-              "lost": 7,
-              "points": 16,
-              "goalsFor": 13,
-              "goalsAgainst": 28,
-              "goalDifference": -15
-            },
-            {
               "position": 15,
               "team": {
                 "id": 29,
@@ -4321,15 +4328,15 @@
                 "tla": "SCP",
                 "crest": "https://crests.football-data.org/29.png"
               },
-              "playedGames": 13,
+              "playedGames": 14,
               "form": null,
               "won": 3,
               "draw": 4,
-              "lost": 6,
+              "lost": 7,
               "points": 13,
-              "goalsFor": 17,
-              "goalsAgainst": 21,
-              "goalDifference": -4
+              "goalsFor": 19,
+              "goalsAgainst": 24,
+              "goalDifference": -5
             },
             {
               "position": 16,
