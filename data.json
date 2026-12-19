@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:24:16.337396Z",
+  "updatedAt": "2026-12-19T13:26:28.643715Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -34,7 +34,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:23:32Z",
+          "lastUpdated": "2026-12-19T13:25:40Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -57,8 +57,8 @@
               "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             }
           },
           "odds": {
@@ -1460,7 +1460,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T13:24:04Z",
+          "lastUpdated": "2026-12-19T13:26:12Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
