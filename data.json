@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:18:21.691200Z",
+  "updatedAt": "2026-12-19T17:20:31.662032Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2671,7 +2671,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:17:40Z",
+          "lastUpdated": "2026-12-19T17:20:20Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
