@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T21:54:15.610776Z",
+  "updatedAt": "2026-12-19T21:56:14.522485Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1665,7 +1665,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T21:53:24Z",
+          "lastUpdated": "2026-12-19T21:55:32Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -1731,7 +1731,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1790,7 +1790,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -1849,7 +1849,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -1908,7 +1908,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -1967,7 +1967,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -2026,7 +2026,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:29Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 77,
             "name": "Athletic Club",
@@ -3496,11 +3496,11 @@
           },
           "id": 565894,
           "utcDate": "2026-12-18T19:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:28Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
@@ -3516,15 +3516,15 @@
             "crest": "https://crests.football-data.org/12.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -3896,7 +3896,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:28Z",
+          "lastUpdated": "2026-12-19T01:32:01Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
@@ -3955,7 +3955,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:28Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
@@ -4014,7 +4014,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-18T00:20:28Z",
+          "lastUpdated": "2026-12-19T00:20:31Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
