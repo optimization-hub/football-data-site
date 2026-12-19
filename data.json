@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T19:14:14.304754Z",
+  "updatedAt": "2026-12-19T19:16:12.993998Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -298,7 +298,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T19:13:56Z",
+          "lastUpdated": "2026-12-19T19:16:04Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -314,10 +314,10 @@
             "crest": "https://crests.football-data.org/73.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
+              "home": 2,
               "away": 1
             },
             "halfTime": {
@@ -1463,11 +1463,11 @@
           },
           "id": 564797,
           "utcDate": "2026-12-19T13:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T15:00:36Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
@@ -1483,15 +1483,15 @@
             "crest": "https://crests.football-data.org/5335.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 4,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             }
           },
           "odds": {
@@ -1529,11 +1529,11 @@
           },
           "id": 564791,
           "utcDate": "2026-12-19T15:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T17:17:08Z",
           "homeTeam": {
             "id": 95,
             "name": "Valencia CF",
@@ -1549,15 +1549,15 @@
             "crest": "https://crests.football-data.org/80.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
@@ -1595,11 +1595,11 @@
           },
           "id": 564792,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T19:16:04Z",
           "homeTeam": {
             "id": 79,
             "name": "CA Osasuna",
@@ -1615,15 +1615,15 @@
             "crest": "https://crests.football-data.org/94.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             }
           },
           "odds": {
@@ -3830,7 +3830,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T19:13:56Z",
+          "lastUpdated": "2026-12-19T19:16:04Z",
           "homeTeam": {
             "id": 721,
             "name": "RB Leipzig",
