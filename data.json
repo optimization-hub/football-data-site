@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T17:54:15.534781Z",
+  "updatedAt": "2026-12-19T17:56:24.194412Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -298,7 +298,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:53:56Z",
+          "lastUpdated": "2026-12-19T17:56:04Z",
           "homeTeam": {
             "id": 64,
             "name": "Liverpool FC",
@@ -1599,7 +1599,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:53:56Z",
+          "lastUpdated": "2026-12-19T17:56:04Z",
           "homeTeam": {
             "id": 79,
             "name": "CA Osasuna",
@@ -2671,7 +2671,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:53:24Z",
+          "lastUpdated": "2026-12-19T17:55:32Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
@@ -2694,8 +2694,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -3823,7 +3823,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T17:53:56Z",
+          "lastUpdated": "2026-12-19T17:56:04Z",
           "homeTeam": {
             "id": 721,
             "name": "RB Leipzig",
