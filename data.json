@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T20:16:14.764908Z",
+  "updatedAt": "2026-12-19T20:18:13.915013Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1665,7 +1665,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T20:15:16Z",
+          "lastUpdated": "2026-12-19T20:17:24Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -1731,7 +1731,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1790,7 +1790,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -1849,7 +1849,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -1908,7 +1908,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -1967,7 +1967,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -2026,7 +2026,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-18T00:20:29Z",
           "homeTeam": {
             "id": 77,
             "name": "Athletic Club",
@@ -2744,7 +2744,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T20:15:16Z",
+          "lastUpdated": "2026-12-19T20:17:24Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
