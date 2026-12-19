@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:54:13.727707Z",
+  "updatedAt": "2026-12-19T15:56:13.693514Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:56Z",
+          "lastUpdated": "2026-12-19T15:56:04Z",
           "homeTeam": {
             "id": 341,
             "name": "Leeds United FC",
@@ -166,7 +166,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:24Z",
+          "lastUpdated": "2026-12-19T15:55:32Z",
           "homeTeam": {
             "id": 65,
             "name": "Manchester City FC",
@@ -1533,7 +1533,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:56Z",
+          "lastUpdated": "2026-12-19T15:56:04Z",
           "homeTeam": {
             "id": 95,
             "name": "Valencia CF",
@@ -2605,7 +2605,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:56Z",
+          "lastUpdated": "2026-12-19T15:56:04Z",
           "homeTeam": {
             "id": 471,
             "name": "US Sassuolo Calcio",
@@ -3552,7 +3552,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:24Z",
+          "lastUpdated": "2026-12-19T15:55:32Z",
           "homeTeam": {
             "id": 719,
             "name": "SV 07 Elversberg",
@@ -3618,7 +3618,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:24Z",
+          "lastUpdated": "2026-12-19T15:55:32Z",
           "homeTeam": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
@@ -3684,7 +3684,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:56Z",
+          "lastUpdated": "2026-12-19T15:55:32Z",
           "homeTeam": {
             "id": 15,
             "name": "1. FSV Mainz 05",
@@ -3750,7 +3750,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T15:53:24Z",
+          "lastUpdated": "2026-12-19T15:55:32Z",
           "homeTeam": {
             "id": 16,
             "name": "FC Augsburg",
@@ -3766,10 +3766,10 @@
             "crest": "https://crests.football-data.org/29.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 1
             },
             "halfTime": {
