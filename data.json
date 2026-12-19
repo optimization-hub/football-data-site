@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T12:40:15.275387Z",
+  "updatedAt": "2026-12-19T12:41:54.946094Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -30,11 +30,11 @@
           },
           "id": 560695,
           "utcDate": "2026-12-19T12:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-19T12:40:52Z",
           "homeTeam": {
             "id": 402,
             "name": "Brentford FC",
@@ -50,11 +50,11 @@
             "crest": "https://crests.football-data.org/67.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             },
             "halfTime": {
               "home": null,
