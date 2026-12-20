@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:52:15.205993Z",
+  "updatedAt": "2026-12-20T12:54:12.407550Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3015,7 +3015,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T12:51:32Z",
+          "lastUpdated": "2026-12-20T12:53:40Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
