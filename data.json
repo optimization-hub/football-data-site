@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:02:24.639334Z",
+  "updatedAt": "2026-12-20T15:04:16.012988Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -360,7 +360,7 @@
           },
           "id": 560693,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -426,7 +426,7 @@
           },
           "id": 560694,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -492,7 +492,7 @@
           },
           "id": 560697,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -4143,7 +4143,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T15:02:12Z",
+          "lastUpdated": "2026-12-20T15:03:16Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
