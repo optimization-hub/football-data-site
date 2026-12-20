@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:58:32.576999Z",
+  "updatedAt": "2026-12-20T21:00:24.252214Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3314,7 +3314,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T20:57:56Z",
+          "lastUpdated": "2026-12-20T21:00:04Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
