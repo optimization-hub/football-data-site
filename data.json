@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:04:22.883024Z",
+  "updatedAt": "2026-12-20T19:06:25.925891Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2068,7 +2068,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T19:04:20Z",
+          "lastUpdated": "2026-12-20T19:05:24Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2134,7 +2134,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T19:04:20Z",
+          "lastUpdated": "2026-12-20T19:05:24Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -2153,7 +2153,7 @@
             "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
+              "home": 2,
               "away": 0
             },
             "halfTime": {
@@ -4303,7 +4303,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T19:04:20Z",
+          "lastUpdated": "2026-12-20T19:05:24Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
@@ -4319,10 +4319,10 @@
             "crest": "https://crests.football-data.org/18.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 0
             },
             "halfTime": {
