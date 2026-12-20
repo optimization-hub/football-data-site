@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:34:15.034055Z",
+  "updatedAt": "2026-12-20T18:36:12.956977Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3248,7 +3248,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:33:24Z",
+          "lastUpdated": "2026-12-20T18:35:32Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -4299,11 +4299,11 @@
           },
           "id": 565893,
           "utcDate": "2026-12-20T18:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:29Z",
+          "lastUpdated": "2026-12-20T18:35:32Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
@@ -4319,11 +4319,11 @@
             "crest": "https://crests.football-data.org/18.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
