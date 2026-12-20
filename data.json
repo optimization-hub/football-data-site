@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:48:16.891649Z",
+  "updatedAt": "2026-12-20T20:48:31.664413Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T19:25:05Z",
+          "lastUpdated": "2026-12-20T19:25:06Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -2200,7 +2200,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T20:47:16Z",
+          "lastUpdated": "2026-12-20T20:48:20Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
