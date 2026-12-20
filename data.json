@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:58:14.314879Z",
+  "updatedAt": "2026-12-20T15:00:28.037045Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1936,7 +1936,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:57:56Z",
+          "lastUpdated": "2026-12-20T15:00:04Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -3091,7 +3091,7 @@
           },
           "id": 558487,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "IN_PLAY",
+          "status": "PAUSED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -3157,7 +3157,7 @@
           },
           "id": 558488,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "IN_PLAY",
+          "status": "PAUSED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -3257,7 +3257,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11065,
+              "name": "Daniele Doveri",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -4132,11 +4139,11 @@
           },
           "id": 565897,
           "utcDate": "2026-12-20T14:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-20T15:00:04Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
@@ -4152,11 +4159,11 @@
             "crest": "https://crests.football-data.org/10.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             },
             "halfTime": {
               "home": null,
