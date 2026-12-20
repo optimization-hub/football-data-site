@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:46:15.292529Z",
+  "updatedAt": "2026-12-20T17:48:15.296680Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:45:56Z",
+          "lastUpdated": "2026-12-20T17:48:04Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -582,7 +582,7 @@
             "duration": "REGULAR",
             "fullTime": {
               "home": 3,
-              "away": 1
+              "away": 2
             },
             "halfTime": {
               "home": 2,
@@ -2068,7 +2068,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:45:24Z",
+          "lastUpdated": "2026-12-20T17:47:32Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2134,7 +2134,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:45:24Z",
+          "lastUpdated": "2026-12-20T17:47:32Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -3241,7 +3241,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:45:24Z",
+          "lastUpdated": "2026-12-20T17:47:32Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -4230,7 +4230,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:45:56Z",
+          "lastUpdated": "2026-12-20T17:48:04Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
