@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:40:18.061356Z",
+  "updatedAt": "2026-12-20T16:42:33.221034Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:39:48Z",
+          "lastUpdated": "2026-12-20T16:41:56Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -2002,7 +2002,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:39:48Z",
+          "lastUpdated": "2026-12-20T16:41:56Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -4223,7 +4223,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:39:48Z",
+          "lastUpdated": "2026-12-20T16:41:56Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
