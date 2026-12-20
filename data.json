@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:34:17.255399Z",
+  "updatedAt": "2026-12-20T11:36:13.413692Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2990,11 +2990,11 @@
           },
           "id": 558484,
           "utcDate": "2026-12-20T11:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-20T11:35:48Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -3010,11 +3010,11 @@
             "crest": "https://crests.football-data.org/103.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
