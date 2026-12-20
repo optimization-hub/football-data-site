@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T13:06:16.883767Z",
+  "updatedAt": "2026-12-20T13:08:14.268471Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1929,7 +1929,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T13:05:56Z",
+          "lastUpdated": "2026-12-20T13:08:04Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -3015,7 +3015,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T13:05:24Z",
+          "lastUpdated": "2026-12-20T13:07:32Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
