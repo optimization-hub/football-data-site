@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:28:14.571068Z",
+  "updatedAt": "2026-12-20T07:30:29.616541Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1640,11 +1640,11 @@
           },
           "id": 564797,
           "utcDate": "2026-12-19T13:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 559,
             "name": "Sevilla FC",
@@ -1660,15 +1660,15 @@
             "crest": "https://crests.football-data.org/5335.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 4,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             }
           },
           "odds": {
@@ -1706,11 +1706,11 @@
           },
           "id": 564791,
           "utcDate": "2026-12-19T15:15:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 95,
             "name": "Valencia CF",
@@ -1726,15 +1726,15 @@
             "crest": "https://crests.football-data.org/80.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
@@ -1772,11 +1772,11 @@
           },
           "id": 564792,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 79,
             "name": "CA Osasuna",
@@ -1792,15 +1792,15 @@
             "crest": "https://crests.football-data.org/94.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             }
           },
           "odds": {
@@ -1838,11 +1838,11 @@
           },
           "id": 564793,
           "utcDate": "2026-12-19T20:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 81,
             "name": "FC Barcelona",
@@ -1858,15 +1858,15 @@
             "crest": "https://crests.football-data.org/92.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 3,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             }
           },
           "odds": {
@@ -1908,7 +1908,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1967,7 +1967,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -2026,7 +2026,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2085,7 +2085,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -2144,7 +2144,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -2203,7 +2203,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:32Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 77,
             "name": "Athletic Club",
@@ -2657,7 +2657,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 470,
             "name": "Frosinone Calcio",
@@ -2723,7 +2723,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 5890,
             "name": "US Lecce",
@@ -2785,11 +2785,11 @@
           },
           "id": 558480,
           "utcDate": "2026-12-19T14:00:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 471,
             "name": "US Sassuolo Calcio",
@@ -2805,15 +2805,15 @@
             "crest": "https://crests.football-data.org/112.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 4,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2851,11 +2851,11 @@
           },
           "id": 558479,
           "utcDate": "2026-12-19T17:00:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 98,
             "name": "AC Milan",
@@ -2871,15 +2871,15 @@
             "crest": "https://crests.football-data.org/7397.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 0
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2917,11 +2917,11 @@
           },
           "id": 558481,
           "utcDate": "2026-12-19T19:45:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2937,15 +2937,15 @@
             "crest": "https://crests.football-data.org/109.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
-              "away": 3
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -2987,7 +2987,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -3046,7 +3046,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3105,7 +3105,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 454,
             "name": "Venezia FC",
@@ -3164,7 +3164,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -3223,7 +3223,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-19T00:20:32Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
@@ -3677,7 +3677,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 5,
             "name": "FC Bayern München",
@@ -3739,11 +3739,11 @@
           },
           "id": 565895,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 719,
             "name": "SV 07 Elversberg",
@@ -3759,15 +3759,15 @@
             "crest": "https://crests.football-data.org/7.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
@@ -3805,11 +3805,11 @@
           },
           "id": 565896,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T01:32:00Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 3,
             "name": "Bayer 04 Leverkusen",
@@ -3825,15 +3825,15 @@
             "crest": "https://crests.football-data.org/19.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 4,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -3871,11 +3871,11 @@
           },
           "id": 565899,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 15,
             "name": "1. FSV Mainz 05",
@@ -3891,15 +3891,15 @@
             "crest": "https://crests.football-data.org/1.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 1
             }
           },
           "odds": {
@@ -3937,11 +3937,11 @@
           },
           "id": 565901,
           "utcDate": "2026-12-19T14:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 16,
             "name": "FC Augsburg",
@@ -3957,15 +3957,15 @@
             "crest": "https://crests.football-data.org/29.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 3,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -4003,11 +4003,11 @@
           },
           "id": 565898,
           "utcDate": "2026-12-19T17:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 721,
             "name": "RB Leipzig",
@@ -4023,15 +4023,15 @@
             "crest": "https://crests.football-data.org/4.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -4073,7 +4073,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T01:32:01Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
@@ -4132,7 +4132,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
@@ -4191,7 +4191,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-19T00:20:31Z",
+          "lastUpdated": "2026-12-20T00:20:29Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
