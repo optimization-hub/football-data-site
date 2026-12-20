@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:44:13.206606Z",
+  "updatedAt": "2026-12-20T18:46:14.795525Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2068,7 +2068,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:44:04Z",
+          "lastUpdated": "2026-12-20T18:46:12Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2134,7 +2134,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:44:04Z",
+          "lastUpdated": "2026-12-20T18:46:12Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -3248,7 +3248,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:44:04Z",
+          "lastUpdated": "2026-12-20T18:46:12Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -4303,7 +4303,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:44:04Z",
+          "lastUpdated": "2026-12-20T18:46:12Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
