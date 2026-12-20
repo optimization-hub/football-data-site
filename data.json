@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:30:38.900197Z",
+  "updatedAt": "2026-12-20T18:32:14.276647Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3248,7 +3248,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:30:12Z",
+          "lastUpdated": "2026-12-20T18:31:16Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -3264,11 +3264,11 @@
             "crest": "https://crests.football-data.org/115.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
               "home": 0,
