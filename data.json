@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:10:16.516036Z",
+  "updatedAt": "2026-12-20T14:12:14.067424Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1929,7 +1929,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T13:55:00Z",
+          "lastUpdated": "2026-12-20T14:12:04Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -3088,7 +3088,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:09:56Z",
+          "lastUpdated": "2026-12-20T14:12:04Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3154,7 +3154,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:09:56Z",
+          "lastUpdated": "2026-12-20T14:12:04Z",
           "homeTeam": {
             "id": 454,
             "name": "Venezia FC",
