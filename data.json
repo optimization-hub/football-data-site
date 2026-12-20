@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:54:13.766747Z",
+  "updatedAt": "2026-12-20T17:56:32.984934Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -360,11 +360,11 @@
           },
           "id": 560693,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-20T15:59:48Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -380,15 +380,15 @@
             "crest": "https://crests.football-data.org/349.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 4,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -426,11 +426,11 @@
           },
           "id": 560694,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T01:32:00Z",
+          "lastUpdated": "2026-12-20T16:05:08Z",
           "homeTeam": {
             "id": 351,
             "name": "Nottingham Forest FC",
@@ -446,15 +446,15 @@
             "crest": "https://crests.football-data.org/62.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -492,11 +492,11 @@
           },
           "id": 560697,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-20T16:03:00Z",
           "homeTeam": {
             "id": 71,
             "name": "Sunderland AFC",
@@ -512,15 +512,15 @@
             "crest": "https://crests.football-data.org/354.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 2
             }
           },
           "odds": {
@@ -558,11 +558,11 @@
           },
           "id": 560699,
           "utcDate": "2026-12-20T16:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-20T17:55:32Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -578,15 +578,15 @@
             "crest": "https://crests.football-data.org/66.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 3,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 1
             }
           },
           "odds": {
@@ -2068,7 +2068,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:53:56Z",
+          "lastUpdated": "2026-12-20T17:56:04Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2134,7 +2134,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:53:56Z",
+          "lastUpdated": "2026-12-20T17:56:04Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -3237,7 +3237,7 @@
           },
           "id": 558485,
           "utcDate": "2026-12-20T17:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -4230,7 +4230,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:53:24Z",
+          "lastUpdated": "2026-12-20T17:55:32Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
