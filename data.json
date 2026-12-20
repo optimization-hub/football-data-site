@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:04:13.510162Z",
+  "updatedAt": "2026-12-20T17:06:15.352801Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:03:16Z",
+          "lastUpdated": "2026-12-20T17:05:24Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -2002,7 +2002,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:03:16Z",
+          "lastUpdated": "2026-12-20T17:05:24Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -2022,7 +2022,7 @@
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 1
+              "away": 2
             },
             "halfTime": {
               "home": 0,
@@ -3237,11 +3237,11 @@
           },
           "id": 558485,
           "utcDate": "2026-12-20T17:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T00:20:30Z",
+          "lastUpdated": "2026-12-20T17:05:56Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
@@ -3257,11 +3257,11 @@
             "crest": "https://crests.football-data.org/115.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -4223,7 +4223,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:03:16Z",
+          "lastUpdated": "2026-12-20T17:05:24Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
