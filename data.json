@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:06:16.483989Z",
+  "updatedAt": "2026-12-20T21:08:14.477439Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T19:25:05Z",
+          "lastUpdated": "2026-12-20T19:25:06Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -3314,7 +3314,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T21:05:24Z",
+          "lastUpdated": "2026-12-20T21:07:32Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
