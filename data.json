@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:08:14.550287Z",
+  "updatedAt": "2026-12-20T16:10:15.723809Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2002,7 +2002,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:07:48Z",
+          "lastUpdated": "2026-12-20T16:09:56Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -2018,15 +2018,15 @@
             "crest": "https://crests.football-data.org/78.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -4157,7 +4157,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:07:16Z",
+          "lastUpdated": "2026-12-20T16:09:24Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
