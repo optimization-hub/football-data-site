@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T20:14:15.157749Z",
+  "updatedAt": "2026-12-20T20:16:15.652785Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2200,7 +2200,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T20:14:12Z",
+          "lastUpdated": "2026-12-20T20:15:16Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
@@ -3314,7 +3314,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T20:14:12Z",
+          "lastUpdated": "2026-12-20T20:15:16Z",
           "homeTeam": {
             "id": 102,
             "name": "Atalanta BC",
@@ -4303,7 +4303,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T20:13:40Z",
+          "lastUpdated": "2026-12-20T20:15:48Z",
           "homeTeam": {
             "id": 6,
             "name": "FC Schalke 04",
