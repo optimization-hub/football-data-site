@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:48:15.096061Z",
+  "updatedAt": "2026-12-20T21:50:28.452612Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2200,7 +2200,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T21:48:04Z",
+          "lastUpdated": "2026-12-20T21:50:12Z",
           "homeTeam": {
             "id": 560,
             "name": "RC Deportivo La Coruña",
