@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T11:58:15.085445Z",
+  "updatedAt": "2026-12-20T12:00:27.566195Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -394,7 +394,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 58025,
+              "name": "Adam Herczeg",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -453,7 +460,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 213813,
+              "name": "Sam Barrott",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -512,7 +526,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11423,
+              "name": "Andy Madley",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -2994,7 +3015,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T11:58:12Z",
+          "lastUpdated": "2026-12-20T12:00:20Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -3090,7 +3111,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 145272,
+              "name": "Davide Di Marco",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -3149,7 +3177,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 10985,
+              "name": "Michael Fabbri",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -3412,25 +3447,6 @@
             {
               "position": 8,
               "team": {
-                "id": 103,
-                "name": "Bologna FC 1909",
-                "shortName": "Bologna",
-                "tla": "BOL",
-                "crest": "https://crests.football-data.org/103.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 6,
-              "draw": 4,
-              "lost": 5,
-              "points": 22,
-              "goalsFor": 19,
-              "goalsAgainst": 17,
-              "goalDifference": 2
-            },
-            {
-              "position": 9,
-              "team": {
                 "id": 102,
                 "name": "Atalanta BC",
                 "shortName": "Atalanta",
@@ -3445,6 +3461,25 @@
               "points": 22,
               "goalsFor": 28,
               "goalsAgainst": 27,
+              "goalDifference": 1
+            },
+            {
+              "position": 9,
+              "team": {
+                "id": 103,
+                "name": "Bologna FC 1909",
+                "shortName": "Bologna",
+                "tla": "BOL",
+                "crest": "https://crests.football-data.org/103.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 6,
+              "draw": 4,
+              "lost": 6,
+              "points": 22,
+              "goalsFor": 19,
+              "goalsAgainst": 18,
               "goalDifference": 1
             },
             {
@@ -3545,6 +3580,25 @@
             {
               "position": 15,
               "team": {
+                "id": 99,
+                "name": "ACF Fiorentina",
+                "shortName": "Fiorentina",
+                "tla": "FIO",
+                "crest": "https://crests.football-data.org/99.png"
+              },
+              "playedGames": 16,
+              "form": null,
+              "won": 4,
+              "draw": 3,
+              "lost": 9,
+              "points": 15,
+              "goalsFor": 21,
+              "goalsAgainst": 31,
+              "goalDifference": -10
+            },
+            {
+              "position": 16,
+              "team": {
                 "id": 471,
                 "name": "US Sassuolo Calcio",
                 "shortName": "Sassuolo",
@@ -3562,7 +3616,7 @@
               "goalDifference": -12
             },
             {
-              "position": 16,
+              "position": 17,
               "team": {
                 "id": 5890,
                 "name": "US Lecce",
@@ -3579,25 +3633,6 @@
               "goalsFor": 15,
               "goalsAgainst": 33,
               "goalDifference": -18
-            },
-            {
-              "position": 17,
-              "team": {
-                "id": 99,
-                "name": "ACF Fiorentina",
-                "shortName": "Fiorentina",
-                "tla": "FIO",
-                "crest": "https://crests.football-data.org/99.png"
-              },
-              "playedGames": 15,
-              "form": null,
-              "won": 3,
-              "draw": 3,
-              "lost": 9,
-              "points": 12,
-              "goalsFor": 20,
-              "goalsAgainst": 31,
-              "goalDifference": -11
             },
             {
               "position": 18,
