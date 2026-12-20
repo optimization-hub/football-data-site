@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T18:32:14.276647Z",
+  "updatedAt": "2026-12-20T18:34:15.034055Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3248,7 +3248,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T18:31:16Z",
+          "lastUpdated": "2026-12-20T18:33:24Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
