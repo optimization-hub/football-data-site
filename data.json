@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T16:14:24.562938Z",
+  "updatedAt": "2026-12-20T16:16:14.747058Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -4157,7 +4157,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T16:13:40Z",
+          "lastUpdated": "2026-12-20T16:15:48Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
