@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:28:14.702266Z",
+  "updatedAt": "2026-12-20T17:29:59.399275Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -558,7 +558,7 @@
           },
           "id": 560699,
           "utcDate": "2026-12-20T16:30:00Z",
-          "status": "IN_PLAY",
+          "status": "PAUSED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
@@ -1932,11 +1932,11 @@
           },
           "id": 564795,
           "utcDate": "2026-12-20T13:00:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T15:02:12Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1952,15 +1952,15 @@
             "crest": "https://crests.football-data.org/84.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 3,
-              "away": 2
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -1998,11 +1998,11 @@
           },
           "id": 564794,
           "utcDate": "2026-12-20T15:15:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:13:56Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -2018,15 +2018,15 @@
             "crest": "https://crests.football-data.org/78.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
-              "away": 2
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 0,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3241,7 +3241,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:27:16Z",
+          "lastUpdated": "2026-12-20T17:29:24Z",
           "homeTeam": {
             "id": 107,
             "name": "Genoa CFC",
