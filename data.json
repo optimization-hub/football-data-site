@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T17:56:32.984934Z",
+  "updatedAt": "2026-12-20T17:58:15.469555Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:55:32Z",
+          "lastUpdated": "2026-12-20T17:57:40Z",
           "homeTeam": {
             "id": 57,
             "name": "Arsenal FC",
@@ -2068,7 +2068,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:56:04Z",
+          "lastUpdated": "2026-12-20T17:58:12Z",
           "homeTeam": {
             "id": 82,
             "name": "Getafe CF",
@@ -2134,7 +2134,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:56:04Z",
+          "lastUpdated": "2026-12-20T17:58:12Z",
           "homeTeam": {
             "id": 263,
             "name": "Deportivo Alavés",
@@ -4230,7 +4230,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T17:55:32Z",
+          "lastUpdated": "2026-12-20T17:57:40Z",
           "homeTeam": {
             "id": 28,
             "name": "1. FC Union Berlin",
