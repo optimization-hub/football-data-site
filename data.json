@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T14:36:26.055614Z",
+  "updatedAt": "2026-12-20T14:38:16.263426Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T14:37:40Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -430,7 +430,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T14:37:40Z",
           "homeTeam": {
             "id": 351,
             "name": "Nottingham Forest FC",
@@ -496,7 +496,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T14:37:40Z",
           "homeTeam": {
             "id": 71,
             "name": "Sunderland AFC",
@@ -1936,7 +1936,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T14:37:40Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -3025,11 +3025,11 @@
           },
           "id": 558484,
           "utcDate": "2026-12-20T11:30:00Z",
-          "status": "FINISHED",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T13:34:12Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -3045,15 +3045,15 @@
             "crest": "https://crests.football-data.org/103.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 3
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 0
+              "home": null,
+              "away": null
             }
           },
           "odds": {
@@ -3091,11 +3091,11 @@
           },
           "id": 558487,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T00:20:30Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3111,11 +3111,11 @@
             "crest": "https://crests.football-data.org/104.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
-              "away": 0
+              "home": null,
+              "away": null
             },
             "halfTime": {
               "home": null,
@@ -3157,11 +3157,11 @@
           },
           "id": 558488,
           "utcDate": "2026-12-20T14:00:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T01:32:00Z",
           "homeTeam": {
             "id": 454,
             "name": "Venezia FC",
@@ -3177,11 +3177,11 @@
             "crest": "https://crests.football-data.org/5911.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
               "home": null,
@@ -4136,7 +4136,7 @@
           "matchday": 14,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-20T14:35:32Z",
+          "lastUpdated": "2026-12-20T14:37:40Z",
           "homeTeam": {
             "id": 17,
             "name": "SC Freiburg",
