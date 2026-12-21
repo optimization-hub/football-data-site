@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T21:52:29.442645Z",
+  "updatedAt": "2026-12-21T21:54:33.227910Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -628,7 +628,7 @@
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-21T21:52:20Z",
+          "lastUpdated": "2026-12-21T21:54:28Z",
           "homeTeam": {
             "id": 61,
             "name": "Chelsea FC",
@@ -2273,7 +2273,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-21T21:52:20Z",
+          "lastUpdated": "2026-12-21T21:54:28Z",
           "homeTeam": {
             "id": 77,
             "name": "Athletic Club",
