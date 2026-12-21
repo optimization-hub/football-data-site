@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T20:20:15.878144Z",
+  "updatedAt": "2026-12-21T20:22:23.128783Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -624,11 +624,11 @@
           },
           "id": 560701,
           "utcDate": "2026-12-21T20:00:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 16,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-21T20:19:32Z",
+          "lastUpdated": "2026-12-21T00:20:28Z",
           "homeTeam": {
             "id": 61,
             "name": "Chelsea FC",
@@ -644,11 +644,11 @@
             "crest": "https://crests.football-data.org/58.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
               "home": null,
@@ -2273,7 +2273,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-21T20:19:32Z",
+          "lastUpdated": "2026-12-21T20:21:40Z",
           "homeTeam": {
             "id": 77,
             "name": "Athletic Club",
