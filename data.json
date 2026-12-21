@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:58:15.211019Z",
+  "updatedAt": "2026-12-21T18:00:25.877925Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -658,7 +658,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11327,
+              "name": "John Brooks",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -2296,7 +2303,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 206211,
+              "name": "Jesús Gil Manzano",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         }
       ],
       "standings": [
