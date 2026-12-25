@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:58:13.787566Z",
+  "updatedAt": "2026-12-25T00:00:24.344319Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1169,6 +1169,65 @@
             "shortName": "Chelsea",
             "tla": "CHE",
             "crest": "https://crests.football-data.org/61.png"
+          },
+          "score": {
+            "winner": null,
+            "duration": "REGULAR",
+            "fullTime": {
+              "home": null,
+              "away": null
+            },
+            "halfTime": {
+              "home": null,
+              "away": null
+            }
+          },
+          "odds": {
+            "msg": "Activate Odds-Package in User-Panel to retrieve odds."
+          },
+          "referees": []
+        },
+        {
+          "area": {
+            "id": 2072,
+            "name": "England",
+            "code": "ENG",
+            "flag": "https://crests.football-data.org/770.svg"
+          },
+          "competition": {
+            "id": 2021,
+            "name": "Premier League",
+            "code": "PL",
+            "type": "LEAGUE",
+            "emblem": "https://crests.football-data.org/PL.png"
+          },
+          "season": {
+            "id": 2502,
+            "startDate": "2026-08-21",
+            "endDate": "2027-05-30",
+            "currentMatchday": 16,
+            "winner": null
+          },
+          "id": 560724,
+          "utcDate": "2027-01-01T20:00:00Z",
+          "status": "TIMED",
+          "matchday": 19,
+          "stage": "REGULAR_SEASON",
+          "group": null,
+          "lastUpdated": "2026-12-24T00:20:28Z",
+          "homeTeam": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "shortName": "Leeds United",
+            "tla": "LEE",
+            "crest": "https://crests.football-data.org/341.png"
+          },
+          "awayTeam": {
+            "id": 62,
+            "name": "Everton FC",
+            "shortName": "Everton",
+            "tla": "EVE",
+            "crest": "https://crests.football-data.org/62.png"
           },
           "score": {
             "winner": null,
