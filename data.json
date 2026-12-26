@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:04:17.892957Z",
+  "updatedAt": "2026-12-26T13:06:14.782087Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -34,7 +34,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T13:03:16Z",
+          "lastUpdated": "2026-12-26T13:05:24Z",
           "homeTeam": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -53,7 +53,7 @@
             "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 1,
+              "home": 2,
               "away": 0
             },
             "halfTime": {
