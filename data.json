@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:52:16.583495Z",
+  "updatedAt": "2026-12-26T15:54:27.939450Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T15:51:48Z",
+          "lastUpdated": "2026-12-26T15:53:56Z",
           "homeTeam": {
             "id": 62,
             "name": "Everton FC",
@@ -123,8 +123,8 @@
               "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -166,7 +166,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T15:51:48Z",
+          "lastUpdated": "2026-12-26T15:53:56Z",
           "homeTeam": {
             "id": 63,
             "name": "Fulham FC",
@@ -189,8 +189,8 @@
               "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -232,7 +232,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T15:51:48Z",
+          "lastUpdated": "2026-12-26T15:52:52Z",
           "homeTeam": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -255,8 +255,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
@@ -298,7 +298,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T15:51:48Z",
+          "lastUpdated": "2026-12-26T15:53:56Z",
           "homeTeam": {
             "id": 349,
             "name": "Ipswich Town FC",
@@ -321,8 +321,8 @@
               "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
