@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:10:29.592306Z",
+  "updatedAt": "2026-12-26T16:12:14.495147Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T16:09:56Z",
+          "lastUpdated": "2026-12-26T16:12:04Z",
           "homeTeam": {
             "id": 62,
             "name": "Everton FC",
@@ -166,7 +166,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T16:09:56Z",
+          "lastUpdated": "2026-12-26T16:12:04Z",
           "homeTeam": {
             "id": 63,
             "name": "Fulham FC",
@@ -232,7 +232,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T16:09:56Z",
+          "lastUpdated": "2026-12-26T16:12:04Z",
           "homeTeam": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
@@ -298,7 +298,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T16:09:56Z",
+          "lastUpdated": "2026-12-26T16:12:04Z",
           "homeTeam": {
             "id": 349,
             "name": "Ipswich Town FC",
