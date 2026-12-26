@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:54:16.237027Z",
+  "updatedAt": "2026-12-26T18:56:15.096865Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T18:53:40Z",
+          "lastUpdated": "2026-12-26T18:55:48Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
@@ -380,10 +380,10 @@
             "crest": "https://crests.football-data.org/64.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 1
             },
             "halfTime": {
