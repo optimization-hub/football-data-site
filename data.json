@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:00:37.292031Z",
+  "updatedAt": "2026-12-26T00:02:17.563180Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2081,7 +2081,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -2140,7 +2140,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 88,
             "name": "Levante UD",
@@ -2199,7 +2199,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
@@ -2258,7 +2258,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 80,
             "name": "RCD Espanyol de Barcelona",
@@ -4268,7 +4268,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://crests.football-data.org/535.png"
+                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
               },
               "playedGames": 14,
               "form": null,
