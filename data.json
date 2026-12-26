@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:30:27.491097Z",
+  "updatedAt": "2026-12-26T10:32:16.064474Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,7 +64,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11446,
+              "name": "Robert Jones",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
