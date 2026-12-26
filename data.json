@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:20:20.365218Z",
+  "updatedAt": "2026-12-26T18:22:16.015039Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T18:19:32Z",
+          "lastUpdated": "2026-12-26T18:21:40Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
@@ -380,15 +380,15 @@
             "crest": "https://crests.football-data.org/64.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
@@ -4317,7 +4317,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://crests.football-data.org/535.png"
+                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
               },
               "playedGames": 14,
               "form": null,
