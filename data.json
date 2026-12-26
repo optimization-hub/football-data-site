@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T18:00:30.345383Z",
+  "updatedAt": "2026-12-26T18:02:20.487150Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T17:59:16Z",
+          "lastUpdated": "2026-12-26T18:01:24Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
