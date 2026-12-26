@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:58:15.685212Z",
+  "updatedAt": "2026-12-26T01:00:21.347770Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2712,7 +2712,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2771,7 +2771,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -2830,7 +2830,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -2889,7 +2889,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2948,7 +2948,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 5911,
             "name": "AC Monza",
