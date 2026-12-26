@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T20:36:18.801121Z",
+  "updatedAt": "2026-12-26T20:38:14.605938Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -430,7 +430,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T20:35:32Z",
+          "lastUpdated": "2026-12-26T20:37:40Z",
           "homeTeam": {
             "id": 67,
             "name": "Newcastle United FC",
