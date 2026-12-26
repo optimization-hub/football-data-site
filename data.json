@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T16:06:15.275340Z",
+  "updatedAt": "2026-12-26T16:08:28.687543Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -232,7 +232,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-26T15:52:52Z",
+          "lastUpdated": "2026-12-26T16:07:48Z",
           "homeTeam": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
