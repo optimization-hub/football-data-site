@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T00:48:14.918820Z",
+  "updatedAt": "2026-12-26T00:50:24.091176Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2712,7 +2712,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2771,7 +2771,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -2830,7 +2830,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -2889,7 +2889,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -2948,7 +2948,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-25T00:20:30Z",
+          "lastUpdated": "2026-12-24T00:20:28Z",
           "homeTeam": {
             "id": 5911,
             "name": "AC Monza",
@@ -3758,7 +3758,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 512,
             "name": "Stade Brestois 29",
@@ -3817,7 +3817,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 531,
             "name": "ES Troyes AC",
@@ -3876,7 +3876,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 511,
             "name": "Toulouse FC",
@@ -3935,7 +3935,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 548,
             "name": "AS Monaco FC",
@@ -3994,7 +3994,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-24T00:20:28Z",
+          "lastUpdated": "2026-12-25T00:20:30Z",
           "homeTeam": {
             "id": 525,
             "name": "FC Lorient",
