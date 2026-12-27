@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T20:42:16.806607Z",
+  "updatedAt": "2026-12-27T20:44:25.590204Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -628,7 +628,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T20:41:56Z",
+          "lastUpdated": "2026-12-27T20:44:04Z",
           "homeTeam": {
             "id": 354,
             "name": "Crystal Palace FC",
@@ -644,10 +644,10 @@
             "crest": "https://crests.football-data.org/57.png"
           },
           "score": {
-            "winner": "AWAY_TEAM",
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 1
             },
             "halfTime": {
