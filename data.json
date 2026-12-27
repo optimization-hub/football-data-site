@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:30:23.499144Z",
+  "updatedAt": "2026-12-27T14:32:14.549662Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -496,7 +496,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T14:30:12Z",
+          "lastUpdated": "2026-12-27T14:31:16Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -592,7 +592,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11423,
+              "name": "Andy Madley",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
