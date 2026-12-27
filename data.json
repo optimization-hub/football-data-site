@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:10:17.200992Z",
+  "updatedAt": "2026-12-27T14:12:13.839108Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -496,7 +496,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T14:09:56Z",
+          "lastUpdated": "2026-12-27T14:12:04Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -512,11 +512,11 @@
             "crest": "https://crests.football-data.org/61.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
               "home": null,
