@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T23:28:28.935218Z",
+  "updatedAt": "2026-12-27T23:30:18.816783Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -492,11 +492,11 @@
           },
           "id": 560706,
           "utcDate": "2026-12-27T14:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:00Z",
+          "lastUpdated": "2026-12-27T23:25:13Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -512,15 +512,15 @@
             "crest": "https://crests.football-data.org/61.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 3
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 1
             }
           },
           "odds": {
@@ -558,11 +558,11 @@
           },
           "id": 560703,
           "utcDate": "2026-12-27T16:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-27T23:25:13Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
@@ -578,15 +578,15 @@
             "crest": "https://crests.football-data.org/351.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 2,
+              "away": 0
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
@@ -624,11 +624,11 @@
           },
           "id": 560704,
           "utcDate": "2026-12-27T19:00:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:00Z",
+          "lastUpdated": "2026-12-27T23:25:13Z",
           "homeTeam": {
             "id": 354,
             "name": "Crystal Palace FC",
@@ -644,15 +644,15 @@
             "crest": "https://crests.football-data.org/57.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             }
           },
           "odds": {
