@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T00:24:26.909527Z",
+  "updatedAt": "2026-12-27T00:26:15.842427Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -5261,7 +5261,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+                "crest": "https://crests.football-data.org/535.png"
               },
               "playedGames": 14,
               "form": null,
