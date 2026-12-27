@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:36:13.717704Z",
+  "updatedAt": "2026-12-27T14:38:15.635552Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -496,7 +496,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T14:35:32Z",
+          "lastUpdated": "2026-12-27T14:37:40Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
