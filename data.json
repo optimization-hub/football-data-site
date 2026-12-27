@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:52:28.349322Z",
+  "updatedAt": "2026-12-27T19:54:12.863943Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -624,7 +624,7 @@
           },
           "id": 560704,
           "utcDate": "2026-12-27T19:00:00Z",
-          "status": "PAUSED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
