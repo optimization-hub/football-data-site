@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T19:38:16.189803Z",
+  "updatedAt": "2026-12-27T19:40:15.260452Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -628,7 +628,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T19:37:56Z",
+          "lastUpdated": "2026-12-27T19:40:04Z",
           "homeTeam": {
             "id": 354,
             "name": "Crystal Palace FC",
