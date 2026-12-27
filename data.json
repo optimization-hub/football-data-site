@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T18:12:35.300375Z",
+  "updatedAt": "2026-12-27T18:14:16.581404Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T18:11:32Z",
+          "lastUpdated": "2026-12-27T18:13:40Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
