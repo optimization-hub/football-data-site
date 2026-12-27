@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:34:14.499903Z",
+  "updatedAt": "2026-12-27T16:36:15.518420Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -558,11 +558,11 @@
           },
           "id": 560703,
           "utcDate": "2026-12-27T16:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-27T16:35:32Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
@@ -578,11 +578,11 @@
             "crest": "https://crests.football-data.org/351.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
