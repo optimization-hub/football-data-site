@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T11:58:17.572540Z",
+  "updatedAt": "2026-12-27T12:00:23.881907Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -526,7 +526,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 210717,
+              "name": "Farai Hallam",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -5261,7 +5268,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+                "crest": "https://crests.football-data.org/535.png"
               },
               "playedGames": 14,
               "form": null,
