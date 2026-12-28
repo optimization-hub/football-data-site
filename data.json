@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T07:40:15.396258Z",
+  "updatedAt": "2026-12-28T07:42:15.660892Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -3254,7 +3254,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -3313,7 +3313,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3372,7 +3372,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -3431,7 +3431,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 100,
             "name": "AS Roma",
@@ -3490,7 +3490,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 5911,
             "name": "AC Monza",
@@ -3549,7 +3549,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:01Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 108,
             "name": "FC Internazionale Milano",
@@ -3608,7 +3608,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 115,
             "name": "Udinese Calcio",
@@ -3667,7 +3667,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 7397,
             "name": "Como 1907",
@@ -3726,7 +3726,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 112,
             "name": "Parma Calcio 1913",
@@ -3785,7 +3785,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 103,
             "name": "Bologna FC 1909",
