@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T16:12:28.254173Z",
+  "updatedAt": "2026-12-28T16:14:25.498168Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2269,7 +2269,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:28Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -2328,7 +2328,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:28Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 88,
             "name": "Levante UD",
@@ -2387,7 +2387,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:28Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 92,
             "name": "Real Sociedad de Fútbol",
@@ -2446,7 +2446,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:28Z",
+          "lastUpdated": "2026-12-27T01:32:02Z",
           "homeTeam": {
             "id": 80,
             "name": "RCD Espanyol de Barcelona",
@@ -2505,7 +2505,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 94,
             "name": "Villarreal CF",
@@ -2564,7 +2564,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 86,
             "name": "Real Madrid CF",
@@ -2623,7 +2623,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 5335,
             "name": "Real Racing Club de Santander",
@@ -2682,7 +2682,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 84,
             "name": "Málaga CF",
@@ -2741,7 +2741,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 558,
             "name": "RC Celta de Vigo",
@@ -2800,7 +2800,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:28Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 90,
             "name": "Real Betis Balompié",
@@ -4595,7 +4595,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:01Z",
           "homeTeam": {
             "id": 512,
             "name": "Stade Brestois 29",
@@ -4654,7 +4654,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:02Z",
           "homeTeam": {
             "id": 531,
             "name": "ES Troyes AC",
@@ -4713,7 +4713,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:02Z",
           "homeTeam": {
             "id": 511,
             "name": "Toulouse FC",
@@ -4772,7 +4772,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:02Z",
           "homeTeam": {
             "id": 548,
             "name": "AS Monaco FC",
@@ -4831,7 +4831,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T00:20:29Z",
+          "lastUpdated": "2026-12-27T01:32:02Z",
           "homeTeam": {
             "id": 525,
             "name": "FC Lorient",
@@ -4890,7 +4890,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 535,
             "name": "Le Mans FC",
@@ -4949,7 +4949,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 1045,
             "name": "Paris FC",
@@ -5008,7 +5008,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 521,
             "name": "Lille OSC",
@@ -5067,7 +5067,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-28T01:32:02Z",
+          "lastUpdated": "2026-12-27T00:20:30Z",
           "homeTeam": {
             "id": 546,
             "name": "Racing Club de Lens",
