@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T01:20:16.790654Z",
+  "updatedAt": "2026-12-29T01:24:13.978475Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -25,7 +25,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560706,
@@ -91,7 +91,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560703,
@@ -157,7 +157,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560704,
@@ -223,7 +223,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560716,
@@ -282,7 +282,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560719,
@@ -341,7 +341,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560720,
@@ -400,7 +400,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560712,
@@ -459,7 +459,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560713,
@@ -518,7 +518,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560715,
@@ -577,7 +577,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560717,
@@ -636,7 +636,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560721,
@@ -695,7 +695,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560714,
@@ -754,7 +754,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560718,
@@ -813,7 +813,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560724,
@@ -872,7 +872,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560730,
@@ -931,7 +931,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560723,
@@ -990,7 +990,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560725,
@@ -1049,7 +1049,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560726,
@@ -1108,7 +1108,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560727,
@@ -1167,7 +1167,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560729,
@@ -1226,7 +1226,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560722,
@@ -1285,7 +1285,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560728,
@@ -1344,7 +1344,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560731,
@@ -1403,7 +1403,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560732,
@@ -1462,7 +1462,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560735,
@@ -1521,7 +1521,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560736,
@@ -1580,7 +1580,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560738,
@@ -1639,7 +1639,7 @@
             "id": 2502,
             "startDate": "2026-08-21",
             "endDate": "2027-05-30",
-            "currentMatchday": 17,
+            "currentMatchday": 18,
             "winner": null
           },
           "id": 560739,
