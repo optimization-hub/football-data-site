@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:32:15.695452Z",
+  "updatedAt": "2026-12-29T20:34:13.233603Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -364,7 +364,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-29T20:31:12Z",
+          "lastUpdated": "2026-12-29T20:33:20Z",
           "homeTeam": {
             "id": 62,
             "name": "Everton FC",
