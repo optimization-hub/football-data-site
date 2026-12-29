@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T21:26:15.772549Z",
+  "updatedAt": "2026-12-29T21:28:24.219149Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -232,7 +232,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-29T21:25:36Z",
+          "lastUpdated": "2026-12-29T21:27:44Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
@@ -364,7 +364,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-29T21:25:36Z",
+          "lastUpdated": "2026-12-29T21:27:44Z",
           "homeTeam": {
             "id": 62,
             "name": "Everton FC",
