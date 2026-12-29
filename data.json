@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T20:16:15.981976Z",
+  "updatedAt": "2026-12-29T20:18:15.479263Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -232,7 +232,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-29T20:15:12Z",
+          "lastUpdated": "2026-12-29T20:17:20Z",
           "homeTeam": {
             "id": 322,
             "name": "Hull City AFC",
@@ -252,7 +252,7 @@
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 2
+              "away": 3
             },
             "halfTime": {
               "home": null,
@@ -298,7 +298,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-29T20:15:12Z",
+          "lastUpdated": "2026-12-29T20:17:20Z",
           "homeTeam": {
             "id": 73,
             "name": "Tottenham Hotspur FC",
