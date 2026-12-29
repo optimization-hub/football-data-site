@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T00:10:16.962972Z",
+  "updatedAt": "2026-12-29T00:12:17.947864Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -4605,7 +4605,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:01Z",
+          "lastUpdated": "2026-12-28T00:20:29Z",
           "homeTeam": {
             "id": 512,
             "name": "Stade Brestois 29",
@@ -4664,7 +4664,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:02Z",
+          "lastUpdated": "2026-12-28T00:20:29Z",
           "homeTeam": {
             "id": 531,
             "name": "ES Troyes AC",
@@ -4723,7 +4723,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:02Z",
+          "lastUpdated": "2026-12-28T00:20:29Z",
           "homeTeam": {
             "id": 511,
             "name": "Toulouse FC",
@@ -4782,7 +4782,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:02Z",
+          "lastUpdated": "2026-12-28T00:20:29Z",
           "homeTeam": {
             "id": 548,
             "name": "AS Monaco FC",
@@ -4841,7 +4841,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T01:32:02Z",
+          "lastUpdated": "2026-12-28T00:20:29Z",
           "homeTeam": {
             "id": 525,
             "name": "FC Lorient",
@@ -4900,7 +4900,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-28T01:32:02Z",
           "homeTeam": {
             "id": 535,
             "name": "Le Mans FC",
@@ -4959,7 +4959,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-28T01:32:02Z",
           "homeTeam": {
             "id": 1045,
             "name": "Paris FC",
@@ -5018,7 +5018,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-28T01:32:02Z",
           "homeTeam": {
             "id": 521,
             "name": "Lille OSC",
@@ -5077,7 +5077,7 @@
           "matchday": 15,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-27T00:20:30Z",
+          "lastUpdated": "2026-12-28T01:32:02Z",
           "homeTeam": {
             "id": 546,
             "name": "Racing Club de Lens",
