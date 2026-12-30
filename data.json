@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:08:14.778854Z",
+  "updatedAt": "2026-12-30T22:10:32.700376Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -562,7 +562,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T22:07:12Z",
+          "lastUpdated": "2026-12-30T22:09:20Z",
           "homeTeam": {
             "id": 58,
             "name": "Aston Villa FC",
@@ -628,7 +628,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T22:06:40Z",
+          "lastUpdated": "2026-12-30T22:09:52Z",
           "homeTeam": {
             "id": 349,
             "name": "Ipswich Town FC",
