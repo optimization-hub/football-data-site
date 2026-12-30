@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T21:28:13.023494Z",
+  "updatedAt": "2026-12-30T21:30:17.493250Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -228,11 +228,11 @@
           },
           "id": 560712,
           "utcDate": "2026-12-30T19:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:26:40Z",
+          "lastUpdated": "2026-12-30T21:27:44Z",
           "homeTeam": {
             "id": 63,
             "name": "Fulham FC",
@@ -298,7 +298,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:26:40Z",
+          "lastUpdated": "2026-12-30T21:29:52Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -364,7 +364,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:26:40Z",
+          "lastUpdated": "2026-12-30T21:29:52Z",
           "homeTeam": {
             "id": 67,
             "name": "Newcastle United FC",
@@ -426,11 +426,11 @@
           },
           "id": 560717,
           "utcDate": "2026-12-30T19:30:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:26:40Z",
+          "lastUpdated": "2026-12-30T21:27:44Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
@@ -496,7 +496,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:26:40Z",
+          "lastUpdated": "2026-12-30T21:29:52Z",
           "homeTeam": {
             "id": 354,
             "name": "Crystal Palace FC",
@@ -628,7 +628,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T21:25:36Z",
+          "lastUpdated": "2026-12-30T21:29:20Z",
           "homeTeam": {
             "id": 349,
             "name": "Ipswich Town FC",
@@ -648,7 +648,7 @@
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 1
+              "away": 2
             },
             "halfTime": {
               "home": 0,
