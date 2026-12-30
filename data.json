@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:24:12.888924Z",
+  "updatedAt": "2026-12-30T22:26:13.696181Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -558,11 +558,11 @@
           },
           "id": 560714,
           "utcDate": "2026-12-30T20:15:00Z",
-          "status": "IN_PLAY",
+          "status": "FINISHED",
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T22:23:12Z",
+          "lastUpdated": "2026-12-30T22:24:16Z",
           "homeTeam": {
             "id": 58,
             "name": "Aston Villa FC",
