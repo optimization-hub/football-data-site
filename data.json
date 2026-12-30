@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T19:44:14.033191Z",
+  "updatedAt": "2026-12-30T19:46:16.478851Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -232,7 +232,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T19:42:40Z",
+          "lastUpdated": "2026-12-30T19:45:51Z",
           "homeTeam": {
             "id": 63,
             "name": "Fulham FC",
@@ -298,7 +298,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T19:42:07Z",
+          "lastUpdated": "2026-12-30T19:45:20Z",
           "homeTeam": {
             "id": 1076,
             "name": "Coventry City FC",
@@ -364,7 +364,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T19:42:08Z",
+          "lastUpdated": "2026-12-30T19:45:19Z",
           "homeTeam": {
             "id": 67,
             "name": "Newcastle United FC",
@@ -430,7 +430,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T19:42:08Z",
+          "lastUpdated": "2026-12-30T19:45:20Z",
           "homeTeam": {
             "id": 66,
             "name": "Manchester United FC",
@@ -496,7 +496,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2026-12-30T19:42:08Z",
+          "lastUpdated": "2026-12-30T19:45:20Z",
           "homeTeam": {
             "id": 354,
             "name": "Crystal Palace FC",
