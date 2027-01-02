@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:28:10.018203Z",
+  "updatedAt": "2027-01-02T11:30:13.607687Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1653,7 +1653,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 265471,
+              "name": "Carlos Muñiz Muñoz",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
