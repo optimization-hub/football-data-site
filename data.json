@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:24:11.278514Z",
+  "updatedAt": "2027-01-02T14:26:10.334214Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:22:08Z",
+          "lastUpdated": "2027-01-02T14:25:20Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -1658,7 +1658,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:22:40Z",
+          "lastUpdated": "2027-01-02T14:24:48Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -2959,7 +2959,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:23:44Z",
+          "lastUpdated": "2027-01-02T14:25:52Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3025,7 +3025,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:23:44Z",
+          "lastUpdated": "2027-01-02T14:25:52Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
