@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:52:20.552672Z",
+  "updatedAt": "2027-01-02T10:54:16.856527Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,7 +64,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 210717,
+              "name": "Farai Hallam",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -123,7 +130,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11520,
+              "name": "Paul Tierney",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
