@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:42:09.715274Z",
+  "updatedAt": "2027-01-02T14:44:11.306167Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1658,7 +1658,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:40:48Z",
+          "lastUpdated": "2027-01-02T14:42:56Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -2959,7 +2959,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:40:48Z",
+          "lastUpdated": "2027-01-02T14:42:56Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -3025,7 +3025,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:40:48Z",
+          "lastUpdated": "2027-01-02T14:42:56Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
