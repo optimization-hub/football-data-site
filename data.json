@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:30:13.498461Z",
+  "updatedAt": "2027-01-02T10:32:29.375387Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -130,7 +130,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11520,
+              "name": "Paul Tierney",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
