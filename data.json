@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:02:10.607709Z",
+  "updatedAt": "2027-01-02T14:04:10.474705Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T14:01:52Z",
+          "lastUpdated": "2027-01-02T14:02:56Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -116,10 +116,10 @@
             "crest": "https://crests.football-data.org/66.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
+              "home": 3,
               "away": 2
             },
             "halfTime": {
