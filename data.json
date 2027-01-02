@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:06:11.616679Z",
+  "updatedAt": "2027-01-02T12:08:26.236550Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2851,7 +2851,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:04:32Z",
+          "lastUpdated": "2027-01-02T12:07:44Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -6140,7 +6140,7 @@
                 "name": "Le Mans FC",
                 "shortName": "Le Mans",
                 "tla": "LMF",
-                "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg"
+                "crest": "https://crests.football-data.org/535.png"
               },
               "playedGames": 14,
               "form": null,
