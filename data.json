@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:40:10.453982Z",
+  "updatedAt": "2027-01-02T12:42:10.743337Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:38:40Z",
+          "lastUpdated": "2027-01-02T12:40:48Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -2851,7 +2851,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:23:44Z",
+          "lastUpdated": "2027-01-02T12:41:52Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
