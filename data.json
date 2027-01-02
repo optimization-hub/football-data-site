@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:58:09.298948Z",
+  "updatedAt": "2027-01-02T14:00:16.741431Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:56:32Z",
+          "lastUpdated": "2027-01-02T13:59:44Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -5466,7 +5466,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 57042,
+              "name": "Willy Delajod",
+              "type": "REFEREE",
+              "nationality": "France"
+            }
+          ]
         },
         {
           "area": {
