@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:34:11.806237Z",
+  "updatedAt": "2027-01-02T11:36:10.568292Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2847,11 +2847,11 @@
           },
           "id": 558473,
           "utcDate": "2027-01-02T11:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T11:35:44Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2867,11 +2867,11 @@
             "crest": "https://crests.football-data.org/107.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
