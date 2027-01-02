@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T11:48:11.597490Z",
+  "updatedAt": "2027-01-02T11:50:11.980221Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2851,7 +2851,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T11:47:28Z",
+          "lastUpdated": "2027-01-02T11:49:36Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
