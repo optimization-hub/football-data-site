@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T06:24:30.158011Z",
+  "updatedAt": "2027-01-02T06:26:14.259514Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,14 +64,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 210717,
-              "name": "Farai Hallam",
-              "type": "REFEREE",
-              "nationality": "England"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
