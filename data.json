@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:44:10.710834Z",
+  "updatedAt": "2027-01-02T12:46:09.762387Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:42:56Z",
+          "lastUpdated": "2027-01-02T12:45:04Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -116,10 +116,10 @@
             "crest": "https://crests.football-data.org/66.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": 0,
+              "home": 1,
               "away": 0
             },
             "halfTime": {
@@ -2847,11 +2847,11 @@
           },
           "id": 558473,
           "utcDate": "2027-01-02T11:30:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:44:00Z",
+          "lastUpdated": "2027-01-02T00:20:29Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2867,28 +2867,21 @@
             "crest": "https://crests.football-data.org/107.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 159361,
-              "name": "Valerio Crezzini",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -2947,14 +2940,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 283434,
-              "name": "Claudio Allegretta",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -3013,14 +2999,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 11002,
-              "name": "Luca Pairetto",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
