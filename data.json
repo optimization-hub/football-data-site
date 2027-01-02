@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:06:09.626198Z",
+  "updatedAt": "2027-01-02T14:08:08.364182Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,7 +64,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 210717,
+              "name": "Farai Hallam",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -89,11 +96,11 @@
           },
           "id": 560730,
           "utcDate": "2027-01-02T12:30:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T14:07:12Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -109,21 +116,28 @@
             "crest": "https://crests.football-data.org/66.png"
           },
           "score": {
-            "winner": null,
+            "winner": "HOME_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 3,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 0
             }
           },
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11520,
+              "name": "Paul Tierney",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -182,7 +196,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 81840,
+              "name": "Lewis Smith",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -241,7 +262,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11446,
+              "name": "Robert Jones",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -300,7 +328,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 213813,
+              "name": "Sam Barrott",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -359,7 +394,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11378,
+              "name": "Tony Harrington",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -418,7 +460,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 23568,
+              "name": "Jarred Gillett",
+              "type": "REFEREE",
+              "nationality": "Australia"
+            }
+          ]
         },
         {
           "area": {
@@ -2906,11 +2955,11 @@
           },
           "id": 558474,
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T14:07:44Z",
           "homeTeam": {
             "id": 586,
             "name": "Torino FC",
@@ -2926,11 +2975,11 @@
             "crest": "https://crests.football-data.org/454.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -2972,11 +3021,11 @@
           },
           "id": 558478,
           "utcDate": "2027-01-02T14:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T14:07:44Z",
           "homeTeam": {
             "id": 99,
             "name": "ACF Fiorentina",
@@ -2992,11 +3041,11 @@
             "crest": "https://crests.football-data.org/110.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
