@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:00:14.151713Z",
+  "updatedAt": "2027-01-02T13:02:11.055468Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:58:56Z",
+          "lastUpdated": "2027-01-02T13:01:04Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -196,7 +196,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 81840,
+              "name": "Lewis Smith",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -255,7 +262,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11446,
+              "name": "Robert Jones",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -314,7 +328,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 213813,
+              "name": "Sam Barrott",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -373,7 +394,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11378,
+              "name": "Tony Harrington",
+              "type": "REFEREE",
+              "nationality": "England"
+            }
+          ]
         },
         {
           "area": {
@@ -432,7 +460,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 23568,
+              "name": "Jarred Gillett",
+              "type": "REFEREE",
+              "nationality": "Australia"
+            }
+          ]
         },
         {
           "area": {
@@ -1653,14 +1688,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 265471,
-              "name": "Carlos Muñiz Muñoz",
-              "type": "REFEREE",
-              "nationality": "Spain"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -2851,7 +2879,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:58:56Z",
+          "lastUpdated": "2027-01-02T13:01:04Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
