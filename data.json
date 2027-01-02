@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:08:26.236550Z",
+  "updatedAt": "2027-01-02T12:10:11.653166Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,14 +64,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 210717,
-              "name": "Farai Hallam",
-              "type": "REFEREE",
-              "nationality": "England"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -130,14 +123,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 11520,
-              "name": "Paul Tierney",
-              "type": "REFEREE",
-              "nationality": "England"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -2851,7 +2837,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:07:44Z",
+          "lastUpdated": "2027-01-02T12:09:52Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
