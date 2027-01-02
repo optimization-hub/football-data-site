@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:24:11.382196Z",
+  "updatedAt": "2027-01-02T13:26:10.683182Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1658,7 +1658,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:22:56Z",
+          "lastUpdated": "2027-01-02T13:25:04Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
