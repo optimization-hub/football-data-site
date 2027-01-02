@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:02:11.055468Z",
+  "updatedAt": "2027-01-02T13:04:11.770763Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:01:04Z",
+          "lastUpdated": "2027-01-02T13:02:08Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -1688,7 +1688,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 265471,
+              "name": "Carlos Muñiz Muñoz",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
@@ -2879,7 +2886,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:01:04Z",
+          "lastUpdated": "2027-01-02T13:03:12Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
