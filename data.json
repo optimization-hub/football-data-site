@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T10:40:11.407611Z",
+  "updatedAt": "2027-01-02T10:42:27.282057Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2874,14 +2874,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 159361,
-              "name": "Valerio Crezzini",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
