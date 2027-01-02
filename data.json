@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:48:11.630465Z",
+  "updatedAt": "2027-01-02T13:50:09.658385Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:46:56Z",
+          "lastUpdated": "2027-01-02T13:49:04Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -1658,7 +1658,7 @@
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:47:28Z",
+          "lastUpdated": "2027-01-02T13:49:36Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
