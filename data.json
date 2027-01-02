@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:22:11.927238Z",
+  "updatedAt": "2027-01-02T12:24:12.562771Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2851,7 +2851,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:21:36Z",
+          "lastUpdated": "2027-01-02T12:23:44Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2874,8 +2874,8 @@
               "away": 1
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             }
           },
           "odds": {
