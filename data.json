@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:38:09.008833Z",
+  "updatedAt": "2027-01-02T12:40:10.453982Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T12:37:36Z",
+          "lastUpdated": "2027-01-02T12:38:40Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
