@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T12:00:15.905175Z",
+  "updatedAt": "2027-01-02T12:02:12.790728Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -2851,7 +2851,7 @@
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T11:59:12Z",
+          "lastUpdated": "2027-01-02T12:01:20Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2867,11 +2867,11 @@
             "crest": "https://crests.football-data.org/107.png"
           },
           "score": {
-            "winner": "DRAW",
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
               "home": 0,
-              "away": 0
+              "away": 1
             },
             "halfTime": {
               "home": null,
@@ -2947,7 +2947,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 283434,
+              "name": "Claudio Allegretta",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -3006,7 +3013,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 11002,
+              "name": "Luca Pairetto",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
@@ -4438,8 +4452,8 @@
               "draw": 3,
               "lost": 9,
               "points": 18,
-              "goalsFor": 11,
-              "goalsAgainst": 22,
+              "goalsFor": 12,
+              "goalsAgainst": 23,
               "goalDifference": -11
             },
             {
@@ -4457,8 +4471,8 @@
               "draw": 3,
               "lost": 9,
               "points": 18,
-              "goalsFor": 15,
-              "goalsAgainst": 27,
+              "goalsFor": 16,
+              "goalsAgainst": 28,
               "goalDifference": -12
             },
             {
