@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T14:58:10.137159Z",
+  "updatedAt": "2027-01-02T15:00:16.906628Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -1654,11 +1654,11 @@
           },
           "id": 564807,
           "utcDate": "2027-01-02T13:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T14:58:56Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1674,21 +1674,28 @@
             "crest": "https://crests.football-data.org/78.png"
           },
           "score": {
-            "winner": null,
+            "winner": "AWAY_TEAM",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 2
             },
             "halfTime": {
-              "home": null,
-              "away": null
+              "home": 1,
+              "away": 1
             }
           },
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 265471,
+              "name": "Carlos Muñiz Muñoz",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
@@ -1747,7 +1754,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 214410,
+              "name": "Alejandro Quintero González",
+              "type": "REFEREE",
+              "nationality": "Spain"
+            }
+          ]
         },
         {
           "area": {
