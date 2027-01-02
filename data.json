@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T13:04:11.770763Z",
+  "updatedAt": "2027-01-02T13:06:11.274953Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -100,7 +100,7 @@
           "matchday": 19,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:02:08Z",
+          "lastUpdated": "2027-01-02T13:05:20Z",
           "homeTeam": {
             "id": 397,
             "name": "Brighton & Hove Albion FC",
@@ -1654,11 +1654,11 @@
           },
           "id": 564807,
           "utcDate": "2027-01-02T13:00:00Z",
-          "status": "TIMED",
+          "status": "IN_PLAY",
           "matchday": 18,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T00:20:29Z",
+          "lastUpdated": "2027-01-02T13:05:52Z",
           "homeTeam": {
             "id": 87,
             "name": "Rayo Vallecano de Madrid",
@@ -1674,11 +1674,11 @@
             "crest": "https://crests.football-data.org/78.png"
           },
           "score": {
-            "winner": null,
+            "winner": "DRAW",
             "duration": "REGULAR",
             "fullTime": {
-              "home": null,
-              "away": null
+              "home": 0,
+              "away": 0
             },
             "halfTime": {
               "home": null,
@@ -2882,11 +2882,11 @@
           },
           "id": 558473,
           "utcDate": "2027-01-02T11:30:00Z",
-          "status": "IN_PLAY",
+          "status": "TIMED",
           "matchday": 17,
           "stage": "REGULAR_SEASON",
           "group": null,
-          "lastUpdated": "2027-01-02T13:03:12Z",
+          "lastUpdated": "2027-01-02T00:20:29Z",
           "homeTeam": {
             "id": 104,
             "name": "Cagliari Calcio",
@@ -2902,28 +2902,21 @@
             "crest": "https://crests.football-data.org/107.png"
           },
           "score": {
-            "winner": "HOME_TEAM",
+            "winner": null,
             "duration": "REGULAR",
             "fullTime": {
-              "home": 2,
-              "away": 1
+              "home": null,
+              "away": null
             },
             "halfTime": {
-              "home": 1,
-              "away": 1
+              "home": null,
+              "away": null
             }
           },
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 159361,
-              "name": "Valerio Crezzini",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -2982,14 +2975,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 283434,
-              "name": "Claudio Allegretta",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -3048,14 +3034,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 11002,
-              "name": "Luca Pairetto",
-              "type": "REFEREE",
-              "nationality": "Italy"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
