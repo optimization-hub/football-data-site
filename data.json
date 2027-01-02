@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T09:30:26.708527Z",
+  "updatedAt": "2027-01-02T09:32:10.586267Z",
   "timezone": "Africa/Casablanca",
   "attribution": "Football data provided by the Football-Data.org API",
   "leagues": [
@@ -64,14 +64,7 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": [
-            {
-              "id": 210717,
-              "name": "Farai Hallam",
-              "type": "REFEREE",
-              "nationality": "England"
-            }
-          ]
+          "referees": []
         },
         {
           "area": {
@@ -2867,7 +2860,14 @@
           "odds": {
             "msg": "Activate Odds-Package in User-Panel to retrieve odds."
           },
-          "referees": []
+          "referees": [
+            {
+              "id": 159361,
+              "name": "Valerio Crezzini",
+              "type": "REFEREE",
+              "nationality": "Italy"
+            }
+          ]
         },
         {
           "area": {
